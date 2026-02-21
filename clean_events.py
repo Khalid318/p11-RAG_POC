@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timedelta
 
 
 with open('evenements_versailles.json', 'r', encoding='utf-8') as fichier:
@@ -19,6 +20,16 @@ for event in evenements:
     # Filtre 2 : exclure si pas de description réelle
     if (not description) or (description.lower() in {"pas de description", "aucune description"}):
         continue
+        
+    # Filtre 3 : exclure si événement de plus d'un an
+    last_end = (event.get("lastTiming") or {}).get("end", "")
+    if last_end:
+        try:
+            dt = datetime.fromisoformat(last_end.replace("+01:00", "").replace("+02:00", ""))
+            if dt < datetime.now() - timedelta(days=365):
+                continue
+        except:
+            pass
 
     # Extraction firstTiming.begin et lastTiming.end (ISO)
     first_timing_begin = (event.get("firstTiming") or {}).get("begin", "Pas de date début")
