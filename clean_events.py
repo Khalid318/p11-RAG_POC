@@ -1,32 +1,68 @@
 import json
 
 
-with open('evenements_ficep.json', 'r', encoding='utf-8') as fichier:
+with open('evenements_versailles.json', 'r', encoding='utf-8') as fichier:
     evenements = json.load(fichier)
-
 
 resultat = []
 
 
 for event in evenements:
-    
+    # Extraction des champs principaux (FR)
+    nom = event.get("title", {}).get("fr", "").strip()
+    description = event.get("description", {}).get("fr", "").strip()
 
-    # L'astuce ".get('clé', {})" évite que le script plante s'il manque une info.
-    evenement_propre = {
-        "nom": event.get("title", {}).get("fr", "Pas de nom"),
-        "description": event.get("description", {}).get("fr", "Pas de description"),
-        "période": event.get("dateRange", {}).get("fr", "Pas de période"),
-        "lieu": event.get("location", {}).get("name", "Pas de lieu"),
-        "adresse": event.get("location", {}).get("address", "Pas d'adresse"),
-        "ville": event.get("location", {}).get("city", "Pas de ville"),
-        "mots-clés": event.get("keywords", {}).get("fr", "Pas de mots-clés")
-    }
+    # Filtre 1 : exclure si pas de titre réel
+    if not nom or nom.lower() in {"pas de nom", "sans titre"}:
+        continue
+
+    # Filtre 2 : exclure si pas de description réelle
+    if (not description) or (description.lower() in {"pas de description", "aucune description"}):
+        continue
+
+    # Extraction firstTiming.begin et lastTiming.end (ISO)
+    first_timing_begin = (event.get("firstTiming") or {}).get("begin", "Pas de date début")
+    last_timing_end = (event.get("lastTiming") or {}).get("end", "Pas de date fin")
+
+
+    lieu = event.get("location", {}).get("name", "Pas de lieu")
+    adresse = event.get("location", {}).get("address", "Pas d'adresse")
+    ville = event.get("location", {}).get("city", "Pas de ville")
+    periode = event.get("dateRange", {}).get("fr", "Pas de période")
+
+
+    # Champ text 
+    mots_cles = event.get("keywords", {}).get("fr", None)
+    has_keywords = bool(mots_cles) and mots_cles != "Pas de mots-clés"
     
+    text = (
+        f"{nom}. "
+        f"{description} "
+        f"Ça se déroule à {lieu}, {adresse}, {ville}. "
+        f"Période : {periode}. "
+    )
+    if has_keywords:
+        text += f" Mots-clés : {mots_cles}."
+
+    evenement_propre = {
+        "nom": nom,
+        "description": description,
+        "période": periode,
+        "lieu": lieu,
+        "adresse": adresse,
+        "ville": ville,
+        "mots-clés": mots_cles,
+        "firstTiming.begin": first_timing_begin,
+        "lastTiming.end": last_timing_end,
+        "text": text
+    }
 
     resultat.append(evenement_propre)
-
 
 with open('evenements_nettoyes.json', 'w', encoding='utf-8') as fichier_sortie:
     json.dump(resultat, fichier_sortie, indent=2, ensure_ascii=False)
 
 print("C'est terminé ! Le fichier 'evenements_nettoyes.json' est prêt.")
+print(f"Événements conservés : {len(resultat)}")
+
+
