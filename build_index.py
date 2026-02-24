@@ -1,3 +1,10 @@
+"""
+build_index.py — Création des embeddings et de l'index Faiss.
+
+Charge les événements nettoyés, transforme chaque champ 'text' en vecteur via l'API Mistral (mistral-embed), 
+et stocke le toutdans un index Faiss (IndexFlatL2). L'index est sauvegardé dans faiss_index/.
+"""
+
 
 import json
 import os

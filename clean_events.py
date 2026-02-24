@@ -1,3 +1,15 @@
+"""
+clean_events.py — Nettoyage et préparation des événements pour le RAG.
+
+Lit les données brutes (evenements_versailles.json), applique 3 filtres :
+1. Exclut les événements sans titre
+2. Exclut les événements sans description
+3. Exclut les événements de plus d'un an
+
+Construit un champ 'text' combinant titre, description, lieu et période
+pour la vectorisation. Sauvegarde dans evenements_nettoyes.json.
+"""
+
 import json
 from datetime import datetime, timedelta
 
@@ -13,11 +25,11 @@ for event in evenements:
     nom = event.get("title", {}).get("fr", "").strip()
     description = event.get("description", {}).get("fr", "").strip()
 
-    # Filtre 1 : exclure si pas de titre réel
+    # Filtre 1 : titre
     if not nom or nom.lower() in {"pas de nom", "sans titre"}:
         continue
 
-    # Filtre 2 : exclure si pas de description réelle
+    # Filtre 2 : description 
     if (not description) or (description.lower() in {"pas de description", "aucune description"}):
         continue
         
@@ -31,7 +43,7 @@ for event in evenements:
         except:
             pass
 
-    # Extraction firstTiming.begin et lastTiming.end (ISO)
+    # Extraction ISO
     first_timing_begin = (event.get("firstTiming") or {}).get("begin", "Pas de date début")
     last_timing_end = (event.get("lastTiming") or {}).get("end", "Pas de date fin")
 

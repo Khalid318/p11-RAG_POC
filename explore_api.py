@@ -1,3 +1,12 @@
+"""
+explore_api.py — Exploration de l'API Open Agenda.
+
+Recherche les agendas culturels actifs, compare le volume d'événements
+sur une fenêtre d'un an glissant, et affiche le top 15 par nombre
+d'événements. Utilisé pour choisir l'agenda le plus pertinent.
+Résultat : agenda Versailles (uid 60871835) sélectionné.
+"""
+
 import os
 from dotenv import load_dotenv
 import requests

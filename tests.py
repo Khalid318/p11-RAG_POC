@@ -1,3 +1,14 @@
+"""
+tests.py — Tests unitaires du pipeline RAG Puls-Events.
+
+9 tests vérifiant :
+- Présence des champs obligatoires (titre, description, text)
+- Cohérence géographique (≥ 95% des événements à Versailles)
+- Fraîcheur des données (aucun événement de plus d'un an)
+- Existence de l'index Faiss
+- Fonctionnement de la recherche Faiss
+"""
+
 import json
 import os
 from dotenv import load_dotenv
