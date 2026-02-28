@@ -12,30 +12,6 @@
     "text": "1725. Des alliés amérindiens à la cour de Louis XV. Retrouvez l'histoire passionnante d'un voyage diplomatique au château de Versailles Ça se déroule à Château de Versailles, Place d'Armes - 78000 Versailles, Versailles. Période : 25 novembre 2025 - 3 mai 2026. "
   },
   {
-    "nom": "L'art sous toutes ses formes",
-    "description": "Des artistes réputés à inconnus vont tenter de vous faire rêver dans des mondes différents. Venez voyager avec eux et partager vos ressentis.",
-    "période": "16 - 22 février",
-    "lieu": "Carré à la Farine",
-    "adresse": "70bis rue de la paroisse 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-16T11:00:00.000+01:00",
-    "lastTiming.end": "2026-02-22T18:00:00.000+01:00",
-    "text": "L'art sous toutes ses formes. Des artistes réputés à inconnus vont tenter de vous faire rêver dans des mondes différents. Venez voyager avec eux et partager vos ressentis. Ça se déroule à Carré à la Farine, 70bis rue de la paroisse 78000 Versailles, Versailles. Période : 16 - 22 février. "
-  },
-  {
-    "nom": "Les Peintres de la Marine, œuvres récentes",
-    "description": "À l'occasion des 400 ans de la Marine, l'espace Richaud accueille 21 Peintres Officiels de la Marine : un voyage maritime haut en couleurs.",
-    "période": "19 novembre 2025 - 3 mai 2026",
-    "lieu": "Espace Richaud",
-    "adresse": "78, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-11-19T12:00:00.000+01:00",
-    "lastTiming.end": "2026-05-03T19:00:00.000+02:00",
-    "text": "Les Peintres de la Marine, œuvres récentes. À l'occasion des 400 ans de la Marine, l'espace Richaud accueille 21 Peintres Officiels de la Marine : un voyage maritime haut en couleurs. Ça se déroule à Espace Richaud, 78, boulevard de la Reine - 78000 Versailles, Versailles. Période : 19 novembre 2025 - 3 mai 2026. "
-  },
-  {
     "nom": "Carte 5 conférences",
     "description": "Procurez-vous la carte permettant d’assister à cinq conférences librement choisies dans le programme 2025/2026 et découvrez des thèmes aussi variés que l'art, la géopolitique ou encore les sciences.",
     "période": "1 décembre 2025 - 31 mars 2026",
@@ -46,385 +22,6 @@
     "firstTiming.begin": "2025-12-01T09:00:00.000+01:00",
     "lastTiming.end": "2026-03-31T18:00:00.000+02:00",
     "text": "Carte 5 conférences. Procurez-vous la carte permettant d’assister à cinq conférences librement choisies dans le programme 2025/2026 et découvrez des thèmes aussi variés que l'art, la géopolitique ou encore les sciences. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 1 décembre 2025 - 31 mars 2026. "
-  },
-  {
-    "nom": "Dominique Petigand - La moindre anomalie",
-    "description": "Avec La moindre anomalie, Dominique Petitgand invite à une expérience immersive où l’écoute est un outil d’exploration.",
-    "période": "23 janvier - 12 avril",
-    "lieu": "La Maréchalerie - Centre d’art contemporain - ÉNSA Versailles",
-    "adresse": "5, avenue de Sceaux - 78000, Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-01-23T14:00:00.000+01:00",
-    "lastTiming.end": "2026-04-12T19:00:00.000+02:00",
-    "text": "Dominique Petigand - La moindre anomalie. Avec La moindre anomalie, Dominique Petitgand invite à une expérience immersive où l’écoute est un outil d’exploration. Ça se déroule à La Maréchalerie - Centre d’art contemporain - ÉNSA Versailles, 5, avenue de Sceaux - 78000, Versailles, Versailles. Période : 23 janvier - 12 avril. "
-  },
-  {
-    "nom": "Cycle de conférences",
-    "description": "Histoire et civilisation, économie, art, sciences : un programme riche et varié !",
-    "période": "12 janvier - 31 mars",
-    "lieu": "Auditorium de l’Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-01-12T14:30:00.000+01:00",
-    "lastTiming.end": "2026-03-31T18:00:00.000+02:00",
-    "text": "Cycle de conférences. Histoire et civilisation, économie, art, sciences : un programme riche et varié ! Ça se déroule à Auditorium de l’Université Ouverte de Versailles, 6, impasse des Gendarmes - 78000 Versailles, Versailles. Période : 12 janvier - 31 mars. "
-  },
-  {
-    "nom": "Verdi et Wagner sur le ring : deux titans face-à-face",
-    "description": "Le vieillard prodigieux : Otello (1887) et Falstaff (1893).",
-    "période": "Mercredi 18 février, 14h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-18T14:30:00.000+01:00",
-    "lastTiming.end": "2026-02-18T18:00:00.000+01:00",
-    "text": "Verdi et Wagner sur le ring : deux titans face-à-face. Le vieillard prodigieux : Otello (1887) et Falstaff (1893). Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 février, 14h30. "
-  },
-  {
-    "nom": "Atelier-goûter de Carnaval au musée",
-    "description": "Les peintures et sculptures du musée fêtent aussi Carnaval !",
-    "période": "Mercredi 18 février, 15h30",
-    "lieu": "Musée Lambinet",
-    "adresse": "54, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-18T15:30:00.000+01:00",
-    "lastTiming.end": "2026-02-18T17:00:00.000+01:00",
-    "text": "Atelier-goûter de Carnaval au musée. Les peintures et sculptures du musée fêtent aussi Carnaval ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Mercredi 18 février, 15h30. "
-  },
-  {
-    "nom": "Montagnes sacrées et pyramides autour du monde",
-    "description": "Les pyramides d'Egypte.",
-    "période": "Mercredi 18 février, 16h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-18T16:30:00.000+01:00",
-    "lastTiming.end": "2026-02-18T18:00:00.000+01:00",
-    "text": "Montagnes sacrées et pyramides autour du monde. Les pyramides d'Egypte. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 février, 16h30. "
-  },
-  {
-    "nom": "Poésie Ouverte : Fabienne Raphoz",
-    "description": "Venez à la rencontre de l'auteure Fabienne Raphoz et découvrez son œuvre.",
-    "période": "Mercredi 18 février, 18h00",
-    "lieu": "Salle Augusta Holmès (Bibliothèque Choiseul)",
-    "adresse": "5, rue de l'Indépendance Américaine- 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-18T18:00:00.000+01:00",
-    "lastTiming.end": "2026-02-18T19:30:00.000+01:00",
-    "text": "Poésie Ouverte : Fabienne Raphoz. Venez à la rencontre de l'auteure Fabienne Raphoz et découvrez son œuvre. Ça se déroule à Salle Augusta Holmès (Bibliothèque Choiseul), 5, rue de l'Indépendance Américaine- 78000 Versailles, Versailles. Période : Mercredi 18 février, 18h00. "
-  },
-  {
-    "nom": "Semaine des orchestres 2026",
-    "description": "Orchestres et ensembles de tous les sites du Conservatoire",
-    "période": "17 - 20 février",
-    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy",
-    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-17T18:30:00.000+01:00",
-    "lastTiming.end": "2026-02-20T19:30:00.000+01:00",
-    "text": "Semaine des orchestres 2026. Orchestres et ensembles de tous les sites du Conservatoire Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 17 - 20 février. "
-  },
-  {
-    "nom": "Conférence en ligne - Histoire du théâtre",
-    "description": "Le théâtre romantique.",
-    "période": "Mercredi 18 février, 18h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-18T18:30:00.000+01:00",
-    "lastTiming.end": "2026-02-18T19:30:00.000+01:00",
-    "text": "Conférence en ligne - Histoire du théâtre. Le théâtre romantique. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 février, 18h30. "
-  },
-  {
-    "nom": "Bébés lecteurs",
-    "description": "Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille.",
-    "période": "20 novembre 2025 - 18 juin 2026, certains jeudis",
-    "lieu": "Bibliothèque Saint-Louis",
-    "adresse": "50, rue Royale - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-11-20T09:30:00.000+01:00",
-    "lastTiming.end": "2026-06-18T11:00:00.000+02:00",
-    "text": "Bébés lecteurs. Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille. Ça se déroule à Bibliothèque Saint-Louis, 50, rue Royale - 78000 Versailles, Versailles. Période : 20 novembre 2025 - 18 juin 2026, certains jeudis. "
-  },
-  {
-    "nom": "Sophro'bib Séniors",
-    "description": "Séance de découverte de la sophrologie animée par Chloé Dufour, sophrologue : présentation d'exercices faciles à mettre en place au quotidien (respiration, relaxation...)",
-    "période": "Jeudi 19 février, 10h00",
-    "lieu": "Bibliothèque des Prés-aux-bois",
-    "adresse": "29, rue de l'École des Postes - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T10:00:00.000+01:00",
-    "lastTiming.end": "2026-02-19T10:45:00.000+01:00",
-    "text": "Sophro'bib Séniors. Séance de découverte de la sophrologie animée par Chloé Dufour, sophrologue : présentation d'exercices faciles à mettre en place au quotidien (respiration, relaxation...) Ça se déroule à Bibliothèque des Prés-aux-bois, 29, rue de l'École des Postes - 78000 Versailles, Versailles. Période : Jeudi 19 février, 10h00. "
-  },
-  {
-    "nom": "Les midis en musique de l'UOV - \"Solos\"",
-    "description": "Rendez-vous musical présenté en partenariat avec le Conservatoire à rayonnement régional de Versailles Grand Parc.",
-    "période": "Jeudi 19 février, 12h00",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T12:00:00.000+01:00",
-    "lastTiming.end": "2026-02-19T13:00:00.000+01:00",
-    "text": "Les midis en musique de l'UOV - \"Solos\". Rendez-vous musical présenté en partenariat avec le Conservatoire à rayonnement régional de Versailles Grand Parc. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 12h00. "
-  },
-  {
-    "nom": "Jeudis dépannage",
-    "description": "4 créneaux individuels d’une heure pour résoudre votre problème sur un ordinateur portable. Prenez rendez-vous et précisez bien votre problème.",
-    "période": "8 janvier - 25 juin, certains jeudis",
-    "lieu": "Médiathèque Ancienne Poste - Heure Joyeuse",
-    "adresse": "3, avenue de Paris - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-01-08T13:00:00.000+01:00",
-    "lastTiming.end": "2026-06-25T17:00:00.000+02:00",
-    "text": "Jeudis dépannage. 4 créneaux individuels d’une heure pour résoudre votre problème sur un ordinateur portable. Prenez rendez-vous et précisez bien votre problème. Ça se déroule à Médiathèque Ancienne Poste - Heure Joyeuse, 3, avenue de Paris - 78000 Versailles, Versailles. Période : 8 janvier - 25 juin, certains jeudis. "
-  },
-  {
-    "nom": "Paroles de chercheurs",
-    "description": "Robotique sociétale et émotionnelle.",
-    "période": "Jeudi 19 février, 14h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T14:30:00.000+01:00",
-    "lastTiming.end": "2026-02-19T16:00:00.000+01:00",
-    "text": "Paroles de chercheurs. Robotique sociétale et émotionnelle. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 14h30. "
-  },
-  {
-    "nom": "Ouverture du musée scientifique du lycée Hoche",
-    "description": "Ouverture du musée scientifique du lycée Hoche : exposition \"enseigner du XVIIIe siècle à l'avènement du numérique\".",
-    "période": "7 février - 18 juin",
-    "lieu": "Musée du lycée Hoche",
-    "adresse": "73, avenue de Saint-Cloud - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-07T09:00:00.000+01:00",
-    "lastTiming.end": "2026-06-18T18:30:00.000+02:00",
-    "text": "Ouverture du musée scientifique du lycée Hoche. Ouverture du musée scientifique du lycée Hoche : exposition \"enseigner du XVIIIe siècle à l'avènement du numérique\". Ça se déroule à Musée du lycée Hoche, 73, avenue de Saint-Cloud - 78000 Versailles, Versailles. Période : 7 février - 18 juin. "
-  },
-  {
-    "nom": "Histoire du bijou",
-    "description": "La Renaissance (partie 1) : les bijoux, le reflet d'un nouveau monde.",
-    "période": "Jeudi 19 février, 16h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T16:30:00.000+01:00",
-    "lastTiming.end": "2026-02-19T18:00:00.000+01:00",
-    "text": "Histoire du bijou. La Renaissance (partie 1) : les bijoux, le reflet d'un nouveau monde. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 16h30. "
-  },
-  {
-    "nom": "Speak-dating (anglais)",
-    "description": "Pour échanger en langue étrangère et améliorer sa pratique en discutant en binôme sur différents thèmes. Dès 16 ans.",
-    "période": "19 février et 16 avril",
-    "lieu": "Bibliothèque Choiseul",
-    "adresse": "5, rue de l'Indépendance américaine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T17:00:00.000+01:00",
-    "lastTiming.end": "2026-04-16T18:00:00.000+02:00",
-    "text": "Speak-dating (anglais). Pour échanger en langue étrangère et améliorer sa pratique en discutant en binôme sur différents thèmes. Dès 16 ans. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : 19 février et 16 avril. "
-  },
-  {
-    "nom": "Jeudi musical : Splendeurs de Dresde",
-    "description": "Le Centre de musique baroque de Versailles vous invite à la nouvelle saison des Jeudis musicaux, auditions hebdomadaires du Chœur des Pages et des Chantres du CMBV à la Chapelle royale de Versailles.",
-    "période": "Jeudi 19 février, 17h30",
-    "lieu": "Chapelle royale",
-    "adresse": "Château de Versailles - Place d'Armes - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T17:30:00.000+01:00",
-    "lastTiming.end": "2026-02-19T18:30:00.000+01:00",
-    "text": "Jeudi musical : Splendeurs de Dresde. Le Centre de musique baroque de Versailles vous invite à la nouvelle saison des Jeudis musicaux, auditions hebdomadaires du Chœur des Pages et des Chantres du CMBV à la Chapelle royale de Versailles. Ça se déroule à Chapelle royale, Château de Versailles - Place d'Armes - 78000 Versailles, Versailles. Période : Jeudi 19 février, 17h30. "
-  },
-  {
-    "nom": "Conférence en ligne - Philosophie - Questions d'éthique",
-    "description": "L'hospitalité.",
-    "période": "Jeudi 19 février, 18h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T18:30:00.000+01:00",
-    "lastTiming.end": "2026-02-19T19:30:00.000+01:00",
-    "text": "Conférence en ligne - Philosophie - Questions d'éthique. L'hospitalité. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 18h30. "
-  },
-  {
-    "nom": "Paris Comedy Club",
-    "description": "Plateau d’humoristes, 5 artistes 5 univers allant du stand-up percutant aux sketchs hilarants. Un spectacle toujours unique.",
-    "période": "23 janvier - 25 juin",
-    "lieu": "Royale Factory",
-    "adresse": "2, rue Jean Houdon - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-01-23T20:30:00.000+01:00",
-    "lastTiming.end": "2026-06-25T22:00:00.000+02:00",
-    "text": "Paris Comedy Club. Plateau d’humoristes, 5 artistes 5 univers allant du stand-up percutant aux sketchs hilarants. Un spectacle toujours unique. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 23 janvier - 25 juin. "
-  },
-  {
-    "nom": "4211 km",
-    "description": "4211 km c’est la distance entre Paris et Téhéran, cette même distance parcourue par Mina et Fereydoun venus se réfugier en France après une révolution qu’on leur a volée.",
-    "période": "19 - 21 février",
-    "lieu": "Théâtre Montansier",
-    "adresse": "13, rue des Réservoirs - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-19T20:30:00.000+01:00",
-    "lastTiming.end": "2026-02-21T22:00:00.000+01:00",
-    "text": "4211 km. 4211 km c’est la distance entre Paris et Téhéran, cette même distance parcourue par Mina et Fereydoun venus se réfugier en France après une révolution qu’on leur a volée. Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : 19 - 21 février. "
-  },
-  {
-    "nom": "Les jardins d'Orient",
-    "description": "Jardins chinois et idéal lettré",
-    "période": "Vendredi 20 février, 14h30",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-20T14:30:00.000+01:00",
-    "lastTiming.end": "2026-02-20T16:00:00.000+01:00",
-    "text": "Les jardins d'Orient. Jardins chinois et idéal lettré Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Vendredi 20 février, 14h30. "
-  },
-  {
-    "nom": "Eurêkartes - Mini-conférence & jeux de société",
-    "description": "Rendez-vous pour une soirée alliant rencontre avec un ou une scientifique et jeux de société.",
-    "période": "Vendredi 20 février, 19h00",
-    "lieu": "Café culturel Cool Beans",
-    "adresse": "11, rue Philippe de Dangeau - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-20T19:00:00.000+01:00",
-    "lastTiming.end": "2026-02-20T20:00:00.000+01:00",
-    "text": "Eurêkartes - Mini-conférence & jeux de société. Rendez-vous pour une soirée alliant rencontre avec un ou une scientifique et jeux de société. Ça se déroule à Café culturel Cool Beans, 11, rue Philippe de Dangeau - 78000 Versailles, Versailles. Période : Vendredi 20 février, 19h00. "
-  },
-  {
-    "nom": "Salon de musique - spécial concours",
-    "description": "Rendez-vous incontournables du vendredi soir à l'Hôtel de la Chancellerie",
-    "période": "30 janvier - 20 février, certains vendredis",
-    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau",
-    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": [
-      "concert",
-      "musique",
-      "élèves",
-      "répertoire"
-    ],
-    "firstTiming.begin": "2026-01-30T20:00:00.000+01:00",
-    "lastTiming.end": "2026-02-20T21:30:00.000+01:00",
-    "text": "Salon de musique - spécial concours. Rendez-vous incontournables du vendredi soir à l'Hôtel de la Chancellerie Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 30 janvier - 20 février, certains vendredis.  Mots-clés : ['concert', 'musique', 'élèves', 'répertoire']."
-  },
-  {
-    "nom": "Hyperactif - Hugues Lavigne",
-    "description": "Humoriste toulousain et véritable phénomène sur les réseaux sociaux, Hugues vous propose un véritable show mêlant stand-up et visuel ! Attention : Spectacle 100% hyperactif, vous êtes prévenus !",
-    "période": "20 et 21 février",
-    "lieu": "Royale Factory",
-    "adresse": "2, rue Jean Houdon - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-20T20:30:00.000+01:00",
-    "lastTiming.end": "2026-02-21T22:00:00.000+01:00",
-    "text": "Hyperactif - Hugues Lavigne. Humoriste toulousain et véritable phénomène sur les réseaux sociaux, Hugues vous propose un véritable show mêlant stand-up et visuel ! Attention : Spectacle 100% hyperactif, vous êtes prévenus ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 20 et 21 février. "
-  },
-  {
-    "nom": "Vacances royales ! Une nouvelle programmation pour toute la famille",
-    "description": "Activités et animations permettront aux plus petits comme aux plus grands de découvrir ensemble le château et ses différents espaces.",
-    "période": "21 février - 8 mars",
-    "lieu": "Château de Versailles",
-    "adresse": "Place d'Armes - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-21T09:30:00.000+01:00",
-    "lastTiming.end": "2026-03-08T17:30:00.000+01:00",
-    "text": "Vacances royales ! Une nouvelle programmation pour toute la famille. Activités et animations permettront aux plus petits comme aux plus grands de découvrir ensemble le château et ses différents espaces. Ça se déroule à Château de Versailles, Place d'Armes - 78000 Versailles, Versailles. Période : 21 février - 8 mars. "
-  },
-  {
-    "nom": "La Voie de l'écuyère – Opus 2026",
-    "description": "Un spectacle de répertoire vivant où l’art équestre dialogue avec la création contemporaine. Entre tradition, sensibilité et diversité des disciplines, soyez témoin d'une expérience immersive.",
-    "période": "21 février - 28 juin",
-    "lieu": "Manège de la Grande écurie, château de Versailles - Académie Équestre de Versailles",
-    "adresse": "Place d'Armes - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-21T18:00:00.000+01:00",
-    "lastTiming.end": "2026-06-28T16:00:00.000+02:00",
-    "text": "La Voie de l'écuyère – Opus 2026. Un spectacle de répertoire vivant où l’art équestre dialogue avec la création contemporaine. Entre tradition, sensibilité et diversité des disciplines, soyez témoin d'une expérience immersive. Ça se déroule à Manège de la Grande écurie, château de Versailles - Académie Équestre de Versailles, Place d'Armes - 78000 Versailles, Versailles. Période : 21 février - 28 juin. "
-  },
-  {
-    "nom": "ZAHO",
-    "description": "Après un concert complet en quelques heures à La Cigale de Paris en décembre 2024, et une date à la Salle Pleyel en décembre 2025 complète plus d'un an avant, Zaho revient sur le devant de la scèn ...",
-    "période": "Samedi 21 février, 20h30",
-    "lieu": "Versailles Palais des Congrès",
-    "adresse": "10 rue de la chancellerie 78000 versailles",
-    "ville": "Versailles",
-    "mots-clés": [
-      "Concert"
-    ],
-    "firstTiming.begin": "2026-02-21T20:30:00.000+01:00",
-    "lastTiming.end": "2026-02-21T22:30:00.000+01:00",
-    "text": "ZAHO. Après un concert complet en quelques heures à La Cigale de Paris en décembre 2024, et une date à la Salle Pleyel en décembre 2025 complète plus d'un an avant, Zaho revient sur le devant de la scèn ... Ça se déroule à Versailles Palais des Congrès, 10 rue de la chancellerie 78000 versailles, Versailles. Période : Samedi 21 février, 20h30.  Mots-clés : ['Concert']."
-  },
-  {
-    "nom": "Spectacle d'improvisation théâtrale",
-    "description": "Le Be'Ding BeDingue Théâtre propose un spectacle où les comédiens alternent des saynètes d'improvisation à partir de thèmes proposés par le public, au fil de catégories définies par le maître de jeu.",
-    "période": "Samedi 21 février, 20h30",
-    "lieu": "Le Bateau",
-    "adresse": "1, rue Georges Bizet - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-21T20:30:00.000+01:00",
-    "lastTiming.end": "2026-02-21T22:00:00.000+01:00",
-    "text": "Spectacle d'improvisation théâtrale. Le Be'Ding BeDingue Théâtre propose un spectacle où les comédiens alternent des saynètes d'improvisation à partir de thèmes proposés par le public, au fil de catégories définies par le maître de jeu. Ça se déroule à Le Bateau, 1, rue Georges Bizet - 78000 Versailles, Versailles. Période : Samedi 21 février, 20h30. "
-  },
-  {
-    "nom": "Dimanche gratuit au musée Lambinet",
-    "description": "Chaque dernier dimanche du mois le musée est gratuit de 10h à 19h.",
-    "période": "26 janvier 2025 - 27 décembre 2026, certains dimanches",
-    "lieu": "Musée Lambinet",
-    "adresse": "54, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-01-26T10:00:00.000+01:00",
-    "lastTiming.end": "2026-12-27T19:00:00.000+01:00",
-    "text": "Dimanche gratuit au musée Lambinet. Chaque dernier dimanche du mois le musée est gratuit de 10h à 19h. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : 26 janvier 2025 - 27 décembre 2026, certains dimanches. "
-  },
-  {
-    "nom": "Guignol - \"L'auberge des voleurs\"",
-    "description": "Retrouvez les aventures de Guignol les dimanches de février. Dès 3 ans.",
-    "période": "1 - 22 février, les dimanches",
-    "lieu": "Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes",
-    "adresse": "17, rue Anatole France - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-01T16:00:00.000+01:00",
-    "lastTiming.end": "2026-02-22T17:00:00.000+01:00",
-    "text": "Guignol - \"L'auberge des voleurs\". Retrouvez les aventures de Guignol les dimanches de février. Dès 3 ans. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 1 - 22 février, les dimanches. "
-  },
-  {
-    "nom": "Eclats de jeunesse",
-    "description": "Ensemble Ouranos/Tanguy de Williencourt - Mozart : Ouverture La Flûte Enchantée Ravel : Pavane pour une infante défunte Mozart : Quintette pour piano et vents Moussorgski : Tableaux d’une exposition",
-    "période": "Dimanche 22 février, 17h00",
-    "lieu": "Théâtre Montansier",
-    "adresse": "13, rue des Réservoirs - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-22T17:00:00.000+01:00",
-    "lastTiming.end": "2026-02-22T18:10:00.000+01:00",
-    "text": "Eclats de jeunesse. Ensemble Ouranos/Tanguy de Williencourt - Mozart : Ouverture La Flûte Enchantée Ravel : Pavane pour une infante défunte Mozart : Quintette pour piano et vents Moussorgski : Tableaux d’une exposition Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : Dimanche 22 février, 17h00. "
   },
   {
     "nom": "Stages jeune public / dessin (initiation)",
@@ -451,6 +48,18 @@
     "text": "Stages jeune public / Découverte de l'aéronautique. Adolescents (dès 13 ans). Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 23 - 27 février. "
   },
   {
+    "nom": "Visite contée : Un voyage en mer",
+    "description": "C'est parti pour un voyage en famille !",
+    "période": "17 janvier - 1 avril",
+    "lieu": "Espace Richaud",
+    "adresse": "78, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-01-17T10:00:00.000+01:00",
+    "lastTiming.end": "2026-04-01T11:00:00.000+02:00",
+    "text": "Visite contée : Un voyage en mer. C'est parti pour un voyage en famille ! Ça se déroule à Espace Richaud, 78, boulevard de la Reine - 78000 Versailles, Versailles. Période : 17 janvier - 1 avril. "
+  },
+  {
     "nom": "Stages cirque enfants – Vacances d'Hiver 2026",
     "description": "Entre jonglage, équilibre, aériens et acrobaties, vos enfants vivront des vacances pas comme les autres. 2 semaines de stages pour une expérience ludique, sportive et découvrir la magie du cirque.",
     "période": "23 février - 5 mars",
@@ -473,6 +82,30 @@
     "firstTiming.begin": "2026-02-23T11:00:00.000+01:00",
     "lastTiming.end": "2026-03-01T18:00:00.000+01:00",
     "text": "Résonance des gestes. Dans un même geste, Daniel Convenant et Eric de Buncey se sont reconnus. Au travers de peintures, encres et sculptures, ils partagent leurs émotions avec nous. Ça se déroule à Carré à la Farine, 70bis rue de la paroisse 78000 Versailles, Versailles. Période : 23 février - 1 mars. "
+  },
+  {
+    "nom": "Les Peintres de la Marine, œuvres récentes",
+    "description": "À l'occasion des 400 ans de la Marine, l'espace Richaud accueille 21 Peintres Officiels de la Marine : un voyage maritime haut en couleurs.",
+    "période": "19 novembre 2025 - 3 mai 2026",
+    "lieu": "Espace Richaud",
+    "adresse": "78, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2025-11-19T12:00:00.000+01:00",
+    "lastTiming.end": "2026-05-03T19:00:00.000+02:00",
+    "text": "Les Peintres de la Marine, œuvres récentes. À l'occasion des 400 ans de la Marine, l'espace Richaud accueille 21 Peintres Officiels de la Marine : un voyage maritime haut en couleurs. Ça se déroule à Espace Richaud, 78, boulevard de la Reine - 78000 Versailles, Versailles. Période : 19 novembre 2025 - 3 mai 2026. "
+  },
+  {
+    "nom": "Dominique Petigand - La moindre anomalie",
+    "description": "Avec La moindre anomalie, Dominique Petitgand invite à une expérience immersive où l’écoute est un outil d’exploration.",
+    "période": "23 janvier - 12 avril",
+    "lieu": "La Maréchalerie - Centre d’art contemporain - ÉNSA Versailles",
+    "adresse": "5, avenue de Sceaux - 78000, Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-01-23T14:00:00.000+01:00",
+    "lastTiming.end": "2026-04-12T19:00:00.000+02:00",
+    "text": "Dominique Petigand - La moindre anomalie. Avec La moindre anomalie, Dominique Petitgand invite à une expérience immersive où l’écoute est un outil d’exploration. Ça se déroule à La Maréchalerie - Centre d’art contemporain - ÉNSA Versailles, 5, avenue de Sceaux - 78000, Versailles, Versailles. Période : 23 janvier - 12 avril. "
   },
   {
     "nom": "Stages adultes / Initiation au dessin",
@@ -499,16 +132,28 @@
     "text": "Stages jeune public : \"Théâtre et improvisation\". Adolescents (de 11 à 14 ans). Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 23 - 27 février. "
   },
   {
-    "nom": "Robot toute !",
-    "description": "Un atelier ludique mêlant construction avec ces legos, et codage. De 7 à 10 ans.",
-    "période": "Mardi 24 février, 10h00",
-    "lieu": "Bibliothèque des Prés-aux-bois",
-    "adresse": "29, rue de l'École des Postes - 78000 Versailles",
+    "nom": "Visite-atelier “Au cœur de l’hiver”",
+    "description": "Les portraits du musée pointent leur nez dehors !",
+    "période": "Jeudi 26 février, 14h00",
+    "lieu": "Musée Lambinet",
+    "adresse": "54, boulevard de la Reine - 78000 Versailles",
     "ville": "Versailles",
     "mots-clés": null,
-    "firstTiming.begin": "2026-02-24T10:00:00.000+01:00",
-    "lastTiming.end": "2026-02-24T11:30:00.000+01:00",
-    "text": "Robot toute !. Un atelier ludique mêlant construction avec ces legos, et codage. De 7 à 10 ans. Ça se déroule à Bibliothèque des Prés-aux-bois, 29, rue de l'École des Postes - 78000 Versailles, Versailles. Période : Mardi 24 février, 10h00. "
+    "firstTiming.begin": "2026-02-26T14:00:00.000+01:00",
+    "lastTiming.end": "2026-02-26T15:30:00.000+01:00",
+    "text": "Visite-atelier “Au cœur de l’hiver”. Les portraits du musée pointent leur nez dehors ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Jeudi 26 février, 14h00. "
+  },
+  {
+    "nom": "Cycle de conférences",
+    "description": "Histoire et civilisation, économie, art, sciences : un programme riche et varié !",
+    "période": "12 janvier - 31 mars",
+    "lieu": "Auditorium de l’Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-01-12T14:30:00.000+01:00",
+    "lastTiming.end": "2026-03-31T18:00:00.000+02:00",
+    "text": "Cycle de conférences. Histoire et civilisation, économie, art, sciences : un programme riche et varié ! Ça se déroule à Auditorium de l’Université Ouverte de Versailles, 6, impasse des Gendarmes - 78000 Versailles, Versailles. Période : 12 janvier - 31 mars. "
   },
   {
     "nom": "Eutrot",
@@ -521,78 +166,6 @@
     "firstTiming.begin": "2026-02-24T14:30:00.000+01:00",
     "lastTiming.end": "2026-03-05T15:30:00.000+01:00",
     "text": "Eutrot. Des chansons, des fleurs, des formules magiques, une attrape tortue et une centaine de tortues… suffiraient-ils pour une fin heureuse ? Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 24 février - 5 mars. "
-  },
-  {
-    "nom": "Soirée films de genre Le Silence des Agneaux",
-    "description": "Animations, surprises et jeux autour du film.",
-    "période": "Mardi 24 février, 20h30",
-    "lieu": "UGC Roxane",
-    "adresse": "6, rue Saint-Simon - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-24T20:30:00.000+01:00",
-    "lastTiming.end": "2026-02-24T23:00:00.000+01:00",
-    "text": "Soirée films de genre Le Silence des Agneaux. Animations, surprises et jeux autour du film. Ça se déroule à UGC Roxane, 6, rue Saint-Simon - 78000 Versailles, Versailles. Période : Mardi 24 février, 20h30. "
-  },
-  {
-    "nom": "Après-midi jeux vidéo",
-    "description": "Des consoles de jeux de dernière génération à ta disposition et des médiateurs pour te faire découvrir des nouveautés.  Dès 7 ans.",
-    "période": "Mercredi 25 février, 14h00, 15h00, 16h00",
-    "lieu": "Bibliothèque Choiseul",
-    "adresse": "5, rue de l'Indépendance américaine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-25T14:00:00.000+01:00",
-    "lastTiming.end": "2026-02-25T17:00:00.000+01:00",
-    "text": "Après-midi jeux vidéo. Des consoles de jeux de dernière génération à ta disposition et des médiateurs pour te faire découvrir des nouveautés.  Dès 7 ans. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : Mercredi 25 février, 14h00, 15h00, 16h00. "
-  },
-  {
-    "nom": "Visite-enquête en famille au musée",
-    "description": "L’hôtel particulier Perrin a été cambriolé !",
-    "période": "Mercredi 25 février, 15h00",
-    "lieu": "Musée Lambinet",
-    "adresse": "54, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-25T15:00:00.000+01:00",
-    "lastTiming.end": "2026-02-25T16:15:00.000+01:00",
-    "text": "Visite-enquête en famille au musée. L’hôtel particulier Perrin a été cambriolé ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Mercredi 25 février, 15h00. "
-  },
-  {
-    "nom": "Visite contée : Un voyage en mer",
-    "description": "C'est parti pour un voyage en famille !",
-    "période": "17 janvier - 1 avril",
-    "lieu": "Espace Richaud",
-    "adresse": "78, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-01-17T10:00:00.000+01:00",
-    "lastTiming.end": "2026-04-01T11:00:00.000+02:00",
-    "text": "Visite contée : Un voyage en mer. C'est parti pour un voyage en famille ! Ça se déroule à Espace Richaud, 78, boulevard de la Reine - 78000 Versailles, Versailles. Période : 17 janvier - 1 avril. "
-  },
-  {
-    "nom": "Handi-jeux et Hand-histoires",
-    "description": "Jeux et histoires sur les thèmes du sport et du handicap, pour sensibiliser tout en s'amusant. De 6 à 10 ans.",
-    "période": "Jeudi 26 février, 10h00",
-    "lieu": "Bibliothèque Choiseul",
-    "adresse": "5, rue de l'Indépendance américaine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-26T10:00:00.000+01:00",
-    "lastTiming.end": "2026-02-26T11:00:00.000+01:00",
-    "text": "Handi-jeux et Hand-histoires. Jeux et histoires sur les thèmes du sport et du handicap, pour sensibiliser tout en s'amusant. De 6 à 10 ans. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : Jeudi 26 février, 10h00. "
-  },
-  {
-    "nom": "Visite-atelier “Au cœur de l’hiver”",
-    "description": "Les portraits du musée pointent leur nez dehors !",
-    "période": "Jeudi 26 février, 14h00",
-    "lieu": "Musée Lambinet",
-    "adresse": "54, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-02-26T14:00:00.000+01:00",
-    "lastTiming.end": "2026-02-26T15:30:00.000+01:00",
-    "text": "Visite-atelier “Au cœur de l’hiver”. Les portraits du musée pointent leur nez dehors ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Jeudi 26 février, 14h00. "
   },
   {
     "nom": "Visite contée du musée",
@@ -617,6 +190,42 @@
     "firstTiming.begin": "2026-02-27T18:00:00.000+01:00",
     "lastTiming.end": "2026-03-08T21:00:00.000+01:00",
     "text": "Stage pluridisciplinaire Ados / Adultes – Vacances Hiver 2026. 2 stages pluridisciplinaires pour découvrir le cirque sous toutes ses formes : équilibre, acrobaties, aériens. Un moment pour s’amuser, se dépasser et libérer l’artiste qui sommeille en vous. Ça se déroule à Chapiteau Méli Mélo, 51-53, rue Rémont - 78000 Versailles, Versailles. Période : 27 février - 8 mars. "
+  },
+  {
+    "nom": "Clochette - Hugo Pêcheur",
+    "description": "Pourquoi est-ce si difficile de dire « Je t’aime » ? On peut passer des heures au téléphone, des soirées entières à parler de tout… mais quand il s’agit d’ouvrir son cœur, c’est silence radio.",
+    "période": "27 et 28 février",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-27T20:30:00.000+01:00",
+    "lastTiming.end": "2026-02-28T22:00:00.000+01:00",
+    "text": "Clochette - Hugo Pêcheur. Pourquoi est-ce si difficile de dire « Je t’aime » ? On peut passer des heures au téléphone, des soirées entières à parler de tout… mais quand il s’agit d’ouvrir son cœur, c’est silence radio. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 27 et 28 février. "
+  },
+  {
+    "nom": "Vacances royales ! Une nouvelle programmation pour toute la famille",
+    "description": "Activités et animations permettront aux plus petits comme aux plus grands de découvrir ensemble le château et ses différents espaces.",
+    "période": "21 février - 8 mars",
+    "lieu": "Château de Versailles",
+    "adresse": "Place d'Armes - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-21T09:30:00.000+01:00",
+    "lastTiming.end": "2026-03-08T17:30:00.000+01:00",
+    "text": "Vacances royales ! Une nouvelle programmation pour toute la famille. Activités et animations permettront aux plus petits comme aux plus grands de découvrir ensemble le château et ses différents espaces. Ça se déroule à Château de Versailles, Place d'Armes - 78000 Versailles, Versailles. Période : 21 février - 8 mars. "
+  },
+  {
+    "nom": "La Voie de l'écuyère – Opus 2026",
+    "description": "Un spectacle de répertoire vivant où l’art équestre dialogue avec la création contemporaine. Entre tradition, sensibilité et diversité des disciplines, soyez témoin d'une expérience immersive.",
+    "période": "21 février - 28 juin",
+    "lieu": "Manège de la Grande écurie, château de Versailles - Académie Équestre de Versailles",
+    "adresse": "Place d'Armes - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-21T18:00:00.000+01:00",
+    "lastTiming.end": "2026-06-28T16:00:00.000+02:00",
+    "text": "La Voie de l'écuyère – Opus 2026. Un spectacle de répertoire vivant où l’art équestre dialogue avec la création contemporaine. Entre tradition, sensibilité et diversité des disciplines, soyez témoin d'une expérience immersive. Ça se déroule à Manège de la Grande écurie, château de Versailles - Académie Équestre de Versailles, Place d'Armes - 78000 Versailles, Versailles. Période : 21 février - 28 juin. "
   },
   {
     "nom": "Visite théâtralisée du musée Lambinet \"Voyage dans les collections\"",
@@ -1003,6 +612,30 @@
     "text": "Conférence en ligne - Histoire de la pensée économique. Le néolibéralisme : dette publique, indépendance des banques centrales, dérèglementation, flexibilité. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mardi 10 mars, 18h30. "
   },
   {
+    "nom": "Semaine de l'improvisation",
+    "description": "Du lundi 9 au dimanche 15 mars",
+    "période": "10 - 15 mars",
+    "lieu": "Hôtel de la Chancellerie",
+    "adresse": "24 rue de la chancellerie, versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-10T19:30:00.000+01:00",
+    "lastTiming.end": "2026-03-15T16:30:00.000+01:00",
+    "text": "Semaine de l'improvisation. Du lundi 9 au dimanche 15 mars Ça se déroule à Hôtel de la Chancellerie, 24 rue de la chancellerie, versailles, Versailles. Période : 10 - 15 mars. "
+  },
+  {
+    "nom": "Semaine de l'improvisation - Jazz en Rameau",
+    "description": "En salle Rameau, les musiciens du département jazz livreront un savant mélange de reprises de standards, d’improvisations et d’arrangements qu'ils joueront pour le plaisir de vos oreilles.",
+    "période": "Mardi 10 mars, 20h00",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-10T20:00:00.000+01:00",
+    "lastTiming.end": "2026-03-10T21:00:00.000+01:00",
+    "text": "Semaine de l'improvisation - Jazz en Rameau. En salle Rameau, les musiciens du département jazz livreront un savant mélange de reprises de standards, d’improvisations et d’arrangements qu'ils joueront pour le plaisir de vos oreilles. Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Mardi 10 mars, 20h00. "
+  },
+  {
     "nom": "Six personnages en quête d’auteur",
     "description": "Abandonnés par leur auteur, six personnages trouvent refuge au Théâtre Montansier, gardien des milliers d’histoires jouées entre ses murs et peuplé par les fantômes des personnages qui l’ont habité.",
     "période": "10 - 15 mars",
@@ -1025,6 +658,18 @@
     "firstTiming.begin": "2025-11-12T09:30:00.000+01:00",
     "lastTiming.end": "2026-05-13T10:00:00.000+02:00",
     "text": "Bébés lecteurs. Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille. Ça se déroule à Bibliothèque des Prés-aux-bois, 29, rue de l'École des Postes - 78000 Versailles, Versailles. Période : 12 novembre 2025 - 13 mai 2026, certains mercredis. "
+  },
+  {
+    "nom": "Atelier parent-enfant de fabrication de marionnettes",
+    "description": "Les enfants et les parents sont invités à participer à un atelier créatif de fabrication de marionnettes, ludique et accessible à tous. De 5 à 10 ans.",
+    "période": "11 et 18 mars",
+    "lieu": "Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes",
+    "adresse": "17, rue Anatole France - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-11T14:00:00.000+01:00",
+    "lastTiming.end": "2026-03-18T16:30:00.000+01:00",
+    "text": "Atelier parent-enfant de fabrication de marionnettes. Les enfants et les parents sont invités à participer à un atelier créatif de fabrication de marionnettes, ludique et accessible à tous. De 5 à 10 ans. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 11 et 18 mars. "
   },
   {
     "nom": "De Rome à Byzance : l'art païen et l'art chrétien du IIIe au Ve siècles",
@@ -1063,6 +708,18 @@
     "text": "Montagnes sacrées et pyramides autour du monde. Les pyramides d'Amérique précolombienne. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 11 mars, 16h30. "
   },
   {
+    "nom": "Cours d'initiation à la maroquinerie",
+    "description": "Initiez-vous au savoir-faire de la maroquinerie. 21h de pratique en atelier pour apprendre les techniques traditionnelles et confectionner vos propres objets.",
+    "période": "11 mars - 22 avril, les mercredis",
+    "lieu": "Campus Versailles",
+    "adresse": "Grandes Ecuries du château de Versailles - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-11T18:30:00.000+01:00",
+    "lastTiming.end": "2026-04-22T21:30:00.000+02:00",
+    "text": "Cours d'initiation à la maroquinerie. Initiez-vous au savoir-faire de la maroquinerie. 21h de pratique en atelier pour apprendre les techniques traditionnelles et confectionner vos propres objets. Ça se déroule à Campus Versailles, Grandes Ecuries du château de Versailles - 78000 Versailles, Versailles. Période : 11 mars - 22 avril, les mercredis. "
+  },
+  {
     "nom": "Bébés lecteurs",
     "description": "Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, les bébés jusqu'à 3 ans et leur famille.",
     "période": "15 janvier - 4 juin, certains jeudis",
@@ -1085,6 +742,18 @@
     "firstTiming.begin": "2022-10-06T09:30:00.000+02:00",
     "lastTiming.end": "2026-06-04T10:15:00.000+02:00",
     "text": "Bébés lecteurs. Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille. Ça se déroule à Bibliothèque Vauban, 76, rue Champ - Lagarde - 78000 Versailles, Versailles. Période : 6 octobre 2022 - 4 juin 2026, certains jeudis. "
+  },
+  {
+    "nom": "Jeudis dépannage",
+    "description": "4 créneaux individuels d’une heure pour résoudre votre problème sur un ordinateur portable. Prenez rendez-vous et précisez bien votre problème.",
+    "période": "8 janvier - 25 juin, certains jeudis",
+    "lieu": "Médiathèque Ancienne Poste - Heure Joyeuse",
+    "adresse": "3, avenue de Paris - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-01-08T13:00:00.000+01:00",
+    "lastTiming.end": "2026-06-25T17:00:00.000+02:00",
+    "text": "Jeudis dépannage. 4 créneaux individuels d’une heure pour résoudre votre problème sur un ordinateur portable. Prenez rendez-vous et précisez bien votre problème. Ça se déroule à Médiathèque Ancienne Poste - Heure Joyeuse, 3, avenue de Paris - 78000 Versailles, Versailles. Période : 8 janvier - 25 juin, certains jeudis. "
   },
   {
     "nom": "Les Grands musées dans le monde : à la (re)découverte des collections permanentes",
@@ -1145,6 +814,18 @@
     "firstTiming.begin": "2026-03-12T18:30:00.000+01:00",
     "lastTiming.end": "2026-03-12T19:30:00.000+01:00",
     "text": "Conférence en ligne - Philosophie - Questions d'éthique. Le bonheur. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 12 mars, 18h30. "
+  },
+  {
+    "nom": "Don Quichotte",
+    "description": "Alberto Naselli, dit Gian Ganassa, forma avec l'acteur vénitien Francesco Baldi, dit Stefanello Bottarga, un duo comique inoubliable qui conquit l'Espagne par ses forces et ses improvisations.",
+    "période": "12 - 15 mars",
+    "lieu": "Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes",
+    "adresse": "17, rue Anatole France - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-12T19:00:00.000+01:00",
+    "lastTiming.end": "2026-03-15T18:15:00.000+01:00",
+    "text": "Don Quichotte. Alberto Naselli, dit Gian Ganassa, forma avec l'acteur vénitien Francesco Baldi, dit Stefanello Bottarga, un duo comique inoubliable qui conquit l'Espagne par ses forces et ses improvisations. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 12 - 15 mars. "
   },
   {
     "nom": "Le Malade imaginaire",
@@ -1224,18 +905,6 @@
     "text": "Salon de musique - Versailles. Rendez-vous incontournables du vendredi soir à l'Hôtel de la Chancellerie. Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 17 octobre 2025 - 29 mai 2026, certains vendredis.  Mots-clés : ['concert', 'musique', 'élèves', 'répertoire']."
   },
   {
-    "nom": "Don Quichotte",
-    "description": "Alberto Naselli, dit Gian Ganassa, forma avec l'acteur vénitien Francesco Baldi, dit Stefanello Bottarga, un duo comique inoubliable qui conquit l'Espagne par ses forces et ses improvisations.",
-    "période": "13 et 15 mars",
-    "lieu": "Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes",
-    "adresse": "17, rue Anatole France - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2026-03-13T19:00:00.000+01:00",
-    "lastTiming.end": "2026-03-15T18:15:00.000+01:00",
-    "text": "Don Quichotte. Alberto Naselli, dit Gian Ganassa, forma avec l'acteur vénitien Francesco Baldi, dit Stefanello Bottarga, un duo comique inoubliable qui conquit l'Espagne par ses forces et ses improvisations. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 13 et 15 mars. "
-  },
-  {
     "nom": "Soirée jeux",
     "description": "La Ludothèque vous invite à participer à sa nouvelle soirée jeux, seul, en famille ou entre amis, pour un moment complètement ludique autour de nos jeux de société ! Dès 8 ans.",
     "période": "Vendredi 13 mars, 19h30",
@@ -1246,6 +915,18 @@
     "firstTiming.begin": "2026-03-13T19:30:00.000+01:00",
     "lastTiming.end": "2026-03-13T22:00:00.000+01:00",
     "text": "Soirée jeux. La Ludothèque vous invite à participer à sa nouvelle soirée jeux, seul, en famille ou entre amis, pour un moment complètement ludique autour de nos jeux de société ! Dès 8 ans. Ça se déroule à Ludothèque de Versailles, 27, rue du Vieux Versailles - 78000 Versailles, Versailles. Période : Vendredi 13 mars, 19h30. "
+  },
+  {
+    "nom": "Semaine de l'improvisation - Le piano improvisé",
+    "description": "Coordination : Francis Vidil",
+    "période": "Vendredi 13 mars, 20h00",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-13T20:00:00.000+01:00",
+    "lastTiming.end": "2026-03-13T21:00:00.000+01:00",
+    "text": "Semaine de l'improvisation - Le piano improvisé. Coordination : Francis Vidil Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Vendredi 13 mars, 20h00. "
   },
   {
     "nom": "Versailles Jazz Festival - Les préludes",
@@ -1270,6 +951,18 @@
     "firstTiming.begin": "2026-03-13T20:30:00.000+01:00",
     "lastTiming.end": "2026-03-13T23:00:00.000+01:00",
     "text": "Concert Versailles Jazz Festival - Les z'otres / Jazz en Band. 2 formations jazz aux univers complémentaires : une fanfare festive et énergique, portée par les cuivres et l’esprit de rue, et un Big Band offrant toute la puissance et l’élégance du jazz orchestral. Ça se déroule à Salle Marcelle Tassencourt, 7 bis, rue Pierre Lescot - 78000 Versailles, Versailles. Période : Vendredi 13 mars, 20h30. "
+  },
+  {
+    "nom": "Ouverture du musée scientifique du lycée Hoche",
+    "description": "Ouverture du musée scientifique du lycée Hoche : exposition \"enseigner du XVIIIe siècle à l'avènement du numérique\".",
+    "période": "7 février - 18 juin",
+    "lieu": "Musée du lycée Hoche",
+    "adresse": "73, avenue de Saint-Cloud - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-07T09:00:00.000+01:00",
+    "lastTiming.end": "2026-06-18T18:30:00.000+02:00",
+    "text": "Ouverture du musée scientifique du lycée Hoche. Ouverture du musée scientifique du lycée Hoche : exposition \"enseigner du XVIIIe siècle à l'avènement du numérique\". Ça se déroule à Musée du lycée Hoche, 73, avenue de Saint-Cloud - 78000 Versailles, Versailles. Période : 7 février - 18 juin. "
   },
   {
     "nom": "Atelier de philosophie",
@@ -1344,6 +1037,18 @@
     "text": "Guignol - \"Une erreur judiciaire\". Retrouvez les aventures de Guignol dans le cadre du Festival Baz'Arts des Mômes. Dès 3 ans. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 14 et 21 mars. "
   },
   {
+    "nom": "Semaine de l'improvisation - Concert « Musique klezmer et improvisation »",
+    "description": "avec Jacques Gandard",
+    "période": "Samedi 14 mars, 18h30",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-14T18:30:00.000+01:00",
+    "lastTiming.end": "2026-03-14T19:30:00.000+01:00",
+    "text": "Semaine de l'improvisation - Concert « Musique klezmer et improvisation ». avec Jacques Gandard Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Samedi 14 mars, 18h30. "
+  },
+  {
     "nom": "Paul de Saint Sernin",
     "description": "Spectacle Humour",
     "période": "Samedi 14 mars, 20h30",
@@ -1408,6 +1113,30 @@
     "firstTiming.begin": "2026-01-18T15:00:00.000+01:00",
     "lastTiming.end": "2026-04-12T16:00:00.000+02:00",
     "text": "Le fantôme de Canterville. Bienvenue au Manoir de Canterville ! Faites attention où vous mettez les pieds car le manoir est hanté… Spectacle enfants dès 5 ans. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 18 janvier - 12 avril, certains dimanches. "
+  },
+  {
+    "nom": "Baz’arts des mômes : scène ouverte au chapiteau",
+    "description": "Un spectacle familial composé de numéros réalisés par des artistes amateurs et élèves du chapiteau et d’autres chapiteaux d’Ile de France.",
+    "période": "Dimanche 15 mars, 15h00",
+    "lieu": "Chapiteau Méli Mélo",
+    "adresse": "51-53, rue Rémont - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-15T15:00:00.000+01:00",
+    "lastTiming.end": "2026-03-15T16:30:00.000+01:00",
+    "text": "Baz’arts des mômes : scène ouverte au chapiteau. Un spectacle familial composé de numéros réalisés par des artistes amateurs et élèves du chapiteau et d’autres chapiteaux d’Ile de France. Ça se déroule à Chapiteau Méli Mélo, 51-53, rue Rémont - 78000 Versailles, Versailles. Période : Dimanche 15 mars, 15h00. "
+  },
+  {
+    "nom": "Semaine de l'improvisation - Concert jazz",
+    "description": "avec la Musique de l'Air et de l'Espace de Vélizy-Villacoublay",
+    "période": "Dimanche 15 mars, 15h30",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-15T15:30:00.000+01:00",
+    "lastTiming.end": "2026-03-15T16:30:00.000+01:00",
+    "text": "Semaine de l'improvisation - Concert jazz. avec la Musique de l'Air et de l'Espace de Vélizy-Villacoublay Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Dimanche 15 mars, 15h30. "
   },
   {
     "nom": "Lecture de textes de Claude Simon",
@@ -1590,6 +1319,18 @@
     "text": "Conférence en ligne - Histoire du théâtre. Le théâtre à la Belle Époque : innovation et mise en scène. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 mars, 18h30. "
   },
   {
+    "nom": "Lune d’argent",
+    "description": "Atelier d’initiation à l’enluminure.",
+    "période": "Mercredi 18 mars, 19h30",
+    "lieu": "Café culturel Cool Beans",
+    "adresse": "11, rue Philippe de Dangeau - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-18T19:30:00.000+01:00",
+    "lastTiming.end": "2026-03-18T21:00:00.000+01:00",
+    "text": "Lune d’argent. Atelier d’initiation à l’enluminure. Ça se déroule à Café culturel Cool Beans, 11, rue Philippe de Dangeau - 78000 Versailles, Versailles. Période : Mercredi 18 mars, 19h30. "
+  },
+  {
     "nom": "Bébés lecteurs",
     "description": "Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille.",
     "période": "20 novembre 2025 - 21 mai 2026, certains jeudis",
@@ -1678,6 +1419,18 @@
     "firstTiming.begin": "2026-03-19T18:30:00.000+01:00",
     "lastTiming.end": "2026-03-19T20:00:00.000+01:00",
     "text": "Conférence : 400 ans de la naissance de Jean-Baptiste de La Quintinie. Des salades, des petits pois et des poiriers. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 mars, 18h30. "
+  },
+  {
+    "nom": "Paris Comedy Club",
+    "description": "Plateau d’humoristes, 5 artistes 5 univers allant du stand-up percutant aux sketchs hilarants. Un spectacle toujours unique.",
+    "période": "23 janvier - 25 juin",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-01-23T20:30:00.000+01:00",
+    "lastTiming.end": "2026-06-25T22:00:00.000+02:00",
+    "text": "Paris Comedy Club. Plateau d’humoristes, 5 artistes 5 univers allant du stand-up percutant aux sketchs hilarants. Un spectacle toujours unique. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 23 janvier - 25 juin. "
   },
   {
     "nom": "Joël Vaïsse",
@@ -1989,6 +1742,18 @@
     "text": "Souffles Électro / Résonances Numériques. dans le cadre du Festival ElectroChic Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Mercredi 25 mars, 19h00. "
   },
   {
+    "nom": "Fairespectives - Festival des artisans engagés dans les transitions durables",
+    "description": "Fairespectives est le 1er festival dédié aux artisans engagés dans les transitions écologiques, économiques et sociétales.",
+    "période": "26 - 28 mars",
+    "lieu": "Campus Versailles",
+    "adresse": "Grandes Ecuries du château de Versailles - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-03-26T14:00:00.000+01:00",
+    "lastTiming.end": "2026-03-28T19:00:00.000+01:00",
+    "text": "Fairespectives - Festival des artisans engagés dans les transitions durables. Fairespectives est le 1er festival dédié aux artisans engagés dans les transitions écologiques, économiques et sociétales. Ça se déroule à Campus Versailles, Grandes Ecuries du château de Versailles - 78000 Versailles, Versailles. Période : 26 - 28 mars. "
+  },
+  {
     "nom": "Les Grands musées dans le monde : à la (re)découverte des collections permanentes",
     "description": "Les musées du Vatican à Rome.",
     "période": "Jeudi 26 mars, 14h30",
@@ -2224,6 +1989,18 @@
     "firstTiming.begin": "2026-03-28T20:30:00.000+01:00",
     "lastTiming.end": "2026-03-28T22:00:00.000+01:00",
     "text": "Spectacle d'improvisation théâtrale. Le Be'Ding BeDingue Théâtre propose un spectacle où les comédiens alternent des saynètes d'improvisation à partir de thèmes proposés par le public, au fil de catégories définies par le maître de jeu. Ça se déroule à Le Bateau, 1, rue Georges Bizet - 78000 Versailles, Versailles. Période : Samedi 28 mars, 20h30. "
+  },
+  {
+    "nom": "Dimanche gratuit au musée Lambinet",
+    "description": "Chaque dernier dimanche du mois le musée est gratuit de 10h à 19h.",
+    "période": "26 janvier 2025 - 27 décembre 2026, certains dimanches",
+    "lieu": "Musée Lambinet",
+    "adresse": "54, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2025-01-26T10:00:00.000+01:00",
+    "lastTiming.end": "2026-12-27T19:00:00.000+01:00",
+    "text": "Dimanche gratuit au musée Lambinet. Chaque dernier dimanche du mois le musée est gratuit de 10h à 19h. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : 26 janvier 2025 - 27 décembre 2026, certains dimanches. "
   },
   {
     "nom": "Conférence \"Théodore Gudin : la mer à la chaîne. Premier Peintre Officiel de la Marine (1802-1880)\"",
@@ -2667,6 +2444,18 @@
     "text": "Frantz. Cinq jeunes comédiens d’une inventivité folle, nous racontent ici avec humour et poésie les aventures de Frantz, un jeune employé que la perte de son père va complètement chambouler. Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : 9 et 10 avril. "
   },
   {
+    "nom": "Jérusalem, une pièce d'Ismaël Saidi",
+    "description": "Avec Jérusalem, Ismaël Saidi quitte les rivages du radicalisme pour explorer un autre conflit brûlant : celui de la mémoire, de l’identité et de l’Histoire.",
+    "période": "Jeudi 9 avril, 20h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-04-09T20:30:00.000+02:00",
+    "lastTiming.end": "2026-04-09T22:30:00.000+02:00",
+    "text": "Jérusalem, une pièce d'Ismaël Saidi. Avec Jérusalem, Ismaël Saidi quitte les rivages du radicalisme pour explorer un autre conflit brûlant : celui de la mémoire, de l’identité et de l’Histoire. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 9 avril, 20h30. "
+  },
+  {
     "nom": "Revue de presse - Christophe Alévêque",
     "description": "Une thérapie de groupe improvisée, sans limites, sans structure et sans tabous.",
     "période": "29 janvier et 9 avril",
@@ -2962,6 +2751,18 @@
     "text": "Conférence en ligne - Histoire du théâtre. Aperçu des scènes contemporaines. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 15 avril, 18h30. "
   },
   {
+    "nom": "Bébés lecteurs",
+    "description": "Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille.",
+    "période": "20 novembre 2025 - 18 juin 2026, certains jeudis",
+    "lieu": "Bibliothèque Saint-Louis",
+    "adresse": "50, rue Royale - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2025-11-20T09:30:00.000+01:00",
+    "lastTiming.end": "2026-06-18T11:00:00.000+02:00",
+    "text": "Bébés lecteurs. Un moment à partager dans la convivialité entre les professionnels du livre et de la petite enfance, pour les bébés jusqu'à 3 ans et leur famille. Ça se déroule à Bibliothèque Saint-Louis, 50, rue Royale - 78000 Versailles, Versailles. Période : 20 novembre 2025 - 18 juin 2026, certains jeudis. "
+  },
+  {
     "nom": "Histoire du bijou",
     "description": "Le XIXe siècle : aux portes de la modernité",
     "période": "Jeudi 16 avril, 16h30",
@@ -2972,6 +2773,18 @@
     "firstTiming.begin": "2026-04-16T16:30:00.000+02:00",
     "lastTiming.end": "2026-04-16T18:00:00.000+02:00",
     "text": "Histoire du bijou. Le XIXe siècle : aux portes de la modernité Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 16 avril, 16h30. "
+  },
+  {
+    "nom": "Speak-dating (anglais)",
+    "description": "Pour échanger en langue étrangère et améliorer sa pratique en discutant en binôme sur différents thèmes. Dès 16 ans.",
+    "période": "19 février et 16 avril",
+    "lieu": "Bibliothèque Choiseul",
+    "adresse": "5, rue de l'Indépendance américaine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T17:00:00.000+01:00",
+    "lastTiming.end": "2026-04-16T18:00:00.000+02:00",
+    "text": "Speak-dating (anglais). Pour échanger en langue étrangère et améliorer sa pratique en discutant en binôme sur différents thèmes. Dès 16 ans. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : 19 février et 16 avril. "
   },
   {
     "nom": "Jeudi musical : Petits motets et créations contemporaines",
@@ -3304,6 +3117,18 @@
     "text": "Chasse au trésor. Des messages cachés dans des livres, 7 étages à explorer, des énigmes à résoudre… Sauras-tu relever le défi et trouver le trésor ? À partir de 8 ans. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : Samedi 25 avril, 14h00. "
   },
   {
+    "nom": "Méli Mélo fait son Show - Scène ouverte",
+    "description": "Venez découvrir les talents de l’école de cirque Méli-Mélo.",
+    "période": "Dimanche 26 avril, 14h30",
+    "lieu": "Chapiteau Méli Mélo",
+    "adresse": "51-53, rue Rémont - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-04-26T14:30:00.000+02:00",
+    "lastTiming.end": "2026-04-26T15:30:00.000+02:00",
+    "text": "Méli Mélo fait son Show - Scène ouverte. Venez découvrir les talents de l’école de cirque Méli-Mélo. Ça se déroule à Chapiteau Méli Mélo, 51-53, rue Rémont - 78000 Versailles, Versailles. Période : Dimanche 26 avril, 14h30. "
+  },
+  {
     "nom": "Imagine",
     "description": "Quatre artistes peintres avec un lien amical collaborent pour cette exposition ou domine le style abstrait, une ouverture  sensorielle et émotionnelle sur le monde.",
     "période": "27 avril - 3 mai",
@@ -3338,6 +3163,18 @@
     "firstTiming.begin": "2026-04-30T14:00:00.000+02:00",
     "lastTiming.end": "2026-04-30T16:00:00.000+02:00",
     "text": "Visite-atelier en famille “Fleurs de peinture et de papier”. Un atelier à faire en famille ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Jeudi 30 avril, 14h00. "
+  },
+  {
+    "nom": "Mado. Bientôt très connu",
+    "description": "Mado transforme son parcours inattendu en stand-up énergique et complice. Un spectacle drôle, spontané, où chacun se reconnaît.",
+    "période": "1 et 2 mai",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-01T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-02T22:00:00.000+02:00",
+    "text": "Mado. Bientôt très connu. Mado transforme son parcours inattendu en stand-up énergique et complice. Un spectacle drôle, spontané, où chacun se reconnaît. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 1 et 2 mai. "
   },
   {
     "nom": "Les économistes fondateurs - Éclairer le présent à la lueur des économistes (libéraux) du passé",
@@ -3406,6 +3243,18 @@
     "text": "Jeudi musical : Selva Morale de Claudio Monteverdi. Le Centre de musique baroque de Versailles vous invite à la nouvelle saison des Jeudis musicaux, auditions hebdomadaires du Chœur des Pages et des Chantres du CMBV à la Chapelle royale de Versailles. Ça se déroule à Chapelle royale, Château de Versailles - Place d'Armes - 78000 Versailles, Versailles. Période : Jeudi 7 mai, 17h30.  Mots-clés : ['concert', 'musique baroque', 'chapelle royale', 'château de versailles', 'chant']."
   },
   {
+    "nom": "Charge mentale, sauve qui peut !",
+    "description": "Une comédie menée par un duo de comédiennes déjantées pour rire ensemble sur la charge mentale !",
+    "période": "7 - 9 mai",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-07T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-09T22:00:00.000+02:00",
+    "text": "Charge mentale, sauve qui peut !. Une comédie menée par un duo de comédiennes déjantées pour rire ensemble sur la charge mentale ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 7 - 9 mai. "
+  },
+  {
     "nom": "Karol Beffa",
     "description": "Master-classe autour de la création artistique",
     "période": "9 et 11 mai",
@@ -3455,6 +3304,30 @@
     "firstTiming.begin": "2026-05-13T15:00:00.000+02:00",
     "lastTiming.end": "2026-05-20T19:30:00.000+02:00",
     "text": "Spectacle : Chevauchée baroque. Les Pages du CMBV et les Écuyères de l’Académie Équestre de Versailles unissent leur savoir-faire pour offrir une lecture chorégraphique et spatialisée des petits motets de Nicolas Bernier. Ça se déroule à Manège de la Grande écurie, château de Versailles - Académie Équestre de Versailles, Place d'Armes - 78000 Versailles, Versailles. Période : 13 et 20 mai. "
+  },
+  {
+    "nom": "Alex Di Mambro",
+    "description": "Alex Di Mambro est fasciné par l’absurdité du monde dans lequel nous vivons.",
+    "période": "Vendredi 15 mai, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-15T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-15T22:00:00.000+02:00",
+    "text": "Alex Di Mambro. Alex Di Mambro est fasciné par l’absurdité du monde dans lequel nous vivons. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Vendredi 15 mai, 20h30. "
+  },
+  {
+    "nom": "Gênant - Patrick Piard",
+    "description": "Viens découvrir ou retrouver sur scène les personnages qui t’ont fait rire sur les réseaux.",
+    "période": "Samedi 16 mai, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-16T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-16T22:00:00.000+02:00",
+    "text": "Gênant - Patrick Piard. Viens découvrir ou retrouver sur scène les personnages qui t’ont fait rire sur les réseaux. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Samedi 16 mai, 20h30. "
   },
   {
     "nom": "Récitals de fin d'études - Versailles",
@@ -3541,6 +3414,18 @@
     "text": "Jeudi musical : Grands motets d'Henry Du Mont 2/2. Le Centre de musique baroque de Versailles vous invite à la nouvelle saison des Jeudis musicaux, auditions hebdomadaires du Chœur des Pages et des Chantres du CMBV à la Chapelle royale de Versailles. Ça se déroule à Chapelle royale, Château de Versailles - Place d'Armes - 78000 Versailles, Versailles. Période : Jeudi 21 mai, 17h30. "
   },
   {
+    "nom": "Le dernier boulet du reste de ma vie - Vanessa Kayo",
+    "description": "Vanessa est épanouie : un super boulot, un super ado, et un nouvel homme dans sa vie, un hollandais blond et parfait, après une série interminable de boulets. Peut-être enfin l’homme de sa vie ?",
+    "période": "21 - 23 mai",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-21T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-23T22:00:00.000+02:00",
+    "text": "Le dernier boulet du reste de ma vie - Vanessa Kayo. Vanessa est épanouie : un super boulot, un super ado, et un nouvel homme dans sa vie, un hollandais blond et parfait, après une série interminable de boulets. Peut-être enfin l’homme de sa vie ? Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 21 - 23 mai. "
+  },
+  {
     "nom": "Soirée jeux",
     "description": "La Ludothèque vous invite à participer à sa nouvelle soirée jeux, seul, en famille ou entre amis, pour un moment complètement ludique autour de nos jeux de société ! Dès 8 ans.",
     "période": "Vendredi 22 mai, 19h30",
@@ -3580,6 +3465,18 @@
     "text": "Fab'bal. Spectacle, flashs d'histoire culturelle et bal participatif pour tous ! Ça se déroule à Maison de quartier de Porchefontaine, Versailles, 86 Rue Yves le Coz, 78000 Versailles, Versailles. Période : Samedi 23 mai, 16h00.  Mots-clés : ['spectacle', 'bal']."
   },
   {
+    "nom": "Nuit européenne des musées 2026",
+    "description": "Une soirée exceptionnelle au musée Lambinet.",
+    "période": "Samedi 23 mai, 19h00",
+    "lieu": "Musée Lambinet",
+    "adresse": "54, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-23T19:00:00.000+02:00",
+    "lastTiming.end": "2026-05-23T23:59:00.000+02:00",
+    "text": "Nuit européenne des musées 2026. Une soirée exceptionnelle au musée Lambinet. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Samedi 23 mai, 19h00. "
+  },
+  {
     "nom": "Bébés signeurs",
     "description": "Histoires et comptines en français et en Langue des Signes Française. Ces ateliers de découverte de la communication gestuelle s'adressent aux enfants entre 8 mois et 3 ans et à leurs parents.",
     "période": "4 décembre 2025 et 28 mai 2026",
@@ -3590,6 +3487,30 @@
     "firstTiming.begin": "2025-12-04T10:00:00.000+01:00",
     "lastTiming.end": "2026-05-28T11:00:00.000+02:00",
     "text": "Bébés signeurs. Histoires et comptines en français et en Langue des Signes Française. Ces ateliers de découverte de la communication gestuelle s'adressent aux enfants entre 8 mois et 3 ans et à leurs parents. Ça se déroule à Bibliothèque Saint-Louis, 50, rue Royale - 78000 Versailles, Versailles. Période : 4 décembre 2025 et 28 mai 2026. "
+  },
+  {
+    "nom": "Roman Doduik nouveau spectacle",
+    "description": "Ce nouveau spectacle est à mon image : solaire, drôle, et touchant !",
+    "période": "28 et 29 mai",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-28T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-29T22:00:00.000+02:00",
+    "text": "Roman Doduik nouveau spectacle. Ce nouveau spectacle est à mon image : solaire, drôle, et touchant ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 28 et 29 mai. "
+  },
+  {
+    "nom": "Roman Doduik nouveau spectacle",
+    "description": "Ce nouveau spectacle est à mon image : solaire, drôle, et touchant !",
+    "période": "28 et 29 mai",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-28T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-29T22:00:00.000+02:00",
+    "text": "Roman Doduik nouveau spectacle. Ce nouveau spectacle est à mon image : solaire, drôle, et touchant ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 28 et 29 mai. "
   },
   {
     "nom": "Conception de logos avec Inkscape",
@@ -3638,6 +3559,18 @@
     "text": "Philippine Delaire - Fifiille à papa. Spectacle Humour Ça se déroule à Versailles Palais des Congrès, 10 rue de la chancellerie 78000 versailles, Versailles. Période : Samedi 30 mai, 20h30.  Mots-clés : ['Humour', 'Philippine Delaire', 'Spectacle']."
   },
   {
+    "nom": "Guillaume Guisset En spectacle",
+    "description": "Né à Neuilly dans une famille nombreuse, Guillaume a survécu aux prières en latin, au burn-out de ses potes néo ruraux et à la tristesse des brunchs de la Rive droite.",
+    "période": "Samedi 30 mai, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-30T20:30:00.000+02:00",
+    "lastTiming.end": "2026-05-30T22:00:00.000+02:00",
+    "text": "Guillaume Guisset En spectacle. Né à Neuilly dans une famille nombreuse, Guillaume a survécu aux prières en latin, au burn-out de ses potes néo ruraux et à la tristesse des brunchs de la Rive droite. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Samedi 30 mai, 20h30. "
+  },
+  {
     "nom": "Spectacle d'improvisation théâtrale",
     "description": "Le Be'Ding BeDingue Théâtre propose un spectacle où les comédiens alternent des saynètes d'improvisation à partir de thèmes proposés par le public, au fil de catégories définies par le maître de jeu.",
     "période": "Samedi 30 mai, 20h30",
@@ -3660,6 +3593,18 @@
     "firstTiming.begin": "2026-05-30T20:30:00.000+02:00",
     "lastTiming.end": "2026-05-30T21:35:00.000+02:00",
     "text": "Les Voyages fantastiques. 7 comédiens, 28 décors et 1001 trucages pour raconter trois des plus beaux voyages imaginés par Jules Verne (1828-1905) à travers le regard de Georges Méliès (1861-1938). Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : Samedi 30 mai, 20h30. "
+  },
+  {
+    "nom": "Conférence sur l’histoire du Conservatoire de Versailles Grand Parc",
+    "description": "Focus sur un monument emblématique du quartier Saint-Louis.",
+    "période": "Dimanche 31 mai, 17h00",
+    "lieu": "Musée Lambinet",
+    "adresse": "54, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-05-31T17:00:00.000+02:00",
+    "lastTiming.end": "2026-05-31T18:00:00.000+02:00",
+    "text": "Conférence sur l’histoire du Conservatoire de Versailles Grand Parc. Focus sur un monument emblématique du quartier Saint-Louis. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Dimanche 31 mai, 17h00. "
   },
   {
     "nom": "Exposition des ateliers artistiques de l'UOV",
@@ -3726,6 +3671,18 @@
     "text": "L'enfant et les sortilèges. Maurice Ravel Ça se déroule à Théâtre Montansier, 13 rue des réservoirs, Versailles, Versailles. Période : 4 et 5 juin.  Mots-clés : ['opéra', 'spectacle', 'chant lyrique']."
   },
   {
+    "nom": "Le mec en rose - BenH",
+    "description": "Arrêtez de broyer du noir... Voyez La vie en rose !",
+    "période": "4 et 5 juin",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-04T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-05T22:00:00.000+02:00",
+    "text": "Le mec en rose - BenH. Arrêtez de broyer du noir... Voyez La vie en rose ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 4 et 5 juin. "
+  },
+  {
     "nom": "Abysses harmoniques",
     "description": "En cette « année de la Mer », plongez dans l’univers aquatique envoûtant des « Abysses Harmoniques », un spectacle unique qui unit musique instrumentale, chant et danse, conçu pour les Musicollégiens.",
     "période": "6 et 7 juin",
@@ -3744,6 +3701,18 @@
     "text": "Abysses harmoniques. En cette « année de la Mer », plongez dans l’univers aquatique envoûtant des « Abysses Harmoniques », un spectacle unique qui unit musique instrumentale, chant et danse, conçu pour les Musicollégiens. Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 6 et 7 juin.  Mots-clés : ['spectacle', 'concert', 'danse', 'musique', 'musicollégiens']."
   },
   {
+    "nom": "Éléonore Bauer a pris cher",
+    "description": "\"Bauer a pris cher\", tout est dans le titre !",
+    "période": "Samedi 6 juin, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-06T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-06T22:00:00.000+02:00",
+    "text": "Éléonore Bauer a pris cher. \"Bauer a pris cher\", tout est dans le titre ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Samedi 6 juin, 20h30. "
+  },
+  {
     "nom": "Le monde du carton",
     "description": "Un jour, après une énième journée semblable à toutes les autres, Oscar se retrouve dans un univers étrange, un monde fragile dans lequel, les habitants, les maisons, et les paysages sont en carton.",
     "période": "Mercredi 10 juin, 15h00",
@@ -3754,6 +3723,18 @@
     "firstTiming.begin": "2026-06-10T15:00:00.000+02:00",
     "lastTiming.end": "2026-06-10T16:00:00.000+02:00",
     "text": "Le monde du carton. Un jour, après une énième journée semblable à toutes les autres, Oscar se retrouve dans un univers étrange, un monde fragile dans lequel, les habitants, les maisons, et les paysages sont en carton. Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : Mercredi 10 juin, 15h00. "
+  },
+  {
+    "nom": "Christelle Loury  raconte et chante Edith Piaf",
+    "description": "Un concert de Christelle Loury pour revivre l'émotion Edith Piaf.",
+    "période": "Jeudi 11 juin, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-11T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-11T22:00:00.000+02:00",
+    "text": "Christelle Loury  raconte et chante Edith Piaf. Un concert de Christelle Loury pour revivre l'émotion Edith Piaf. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Jeudi 11 juin, 20h30. "
   },
   {
     "nom": "Soirée jeux",
@@ -3778,6 +3759,18 @@
     "firstTiming.begin": "2026-06-12T20:00:00.000+02:00",
     "lastTiming.end": "2026-06-14T17:00:00.000+02:00",
     "text": "Vibrer Grandir Partager. Fête des orchestres 2026 Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 12 - 14 juin. "
+  },
+  {
+    "nom": "Hors Classe - Bénédicte Bousquet",
+    "description": "Après le succès de D’école et moi , la maîtresse pas comme les autres revient « secouer l’école » avec son nouveau spectacle !",
+    "période": "12 et 13 juin",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-12T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-13T22:00:00.000+02:00",
+    "text": "Hors Classe - Bénédicte Bousquet. Après le succès de D’école et moi , la maîtresse pas comme les autres revient « secouer l’école » avec son nouveau spectacle ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 12 et 13 juin. "
   },
   {
     "nom": "ELENA",
@@ -3834,6 +3827,18 @@
     "text": "Bébés signeurs. Histoires et comptines en français et en Langue des Signes Française. Ces ateliers de découverte de la communication gestuelle s'adressent aux enfants entre 8 mois et 3 ans et à leurs parents. Ça se déroule à Bibliothèque Vauban, 76, rue Champ - Lagarde - 78000 Versailles, Versailles. Période : Jeudi 18 juin, 10h00. "
   },
   {
+    "nom": "Dangereux, mais serein... - Olive",
+    "description": "Cet ancien militaire, ayant pour devise «Ta seule chance, c’est de courir vite !» s’est rendu à l’évidence : «Le mieux, c’est d’en rire !».",
+    "période": "Jeudi 18 juin, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-18T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-18T22:00:00.000+02:00",
+    "text": "Dangereux, mais serein... - Olive. Cet ancien militaire, ayant pour devise «Ta seule chance, c’est de courir vite !» s’est rendu à l’évidence : «Le mieux, c’est d’en rire !». Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Jeudi 18 juin, 20h30. "
+  },
+  {
     "nom": "Musique de chambre au Jeu de Paume",
     "description": "Dans le cadre du festival du Mois Molière 2026",
     "période": "Vendredi 19 juin, 18h00",
@@ -3844,6 +3849,18 @@
     "firstTiming.begin": "2026-06-19T18:00:00.000+02:00",
     "lastTiming.end": "2026-06-19T19:00:00.000+02:00",
     "text": "Musique de chambre au Jeu de Paume. Dans le cadre du festival du Mois Molière 2026 Ça se déroule à Salle du Jeu de paume, rue du jeu de paume, 78000 versailles, Versailles. Période : Vendredi 19 juin, 18h00. "
+  },
+  {
+    "nom": "C'est compliqué je t'expliquerai - Lisa Perrio",
+    "description": "Un spectacle drôle qui raconte avant tout une histoire. Une histoire pleine de personnages, loin des clichés stéréotypés",
+    "période": "19 et 20 juin",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-19T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-20T22:00:00.000+02:00",
+    "text": "C'est compliqué je t'expliquerai - Lisa Perrio. Un spectacle drôle qui raconte avant tout une histoire. Une histoire pleine de personnages, loin des clichés stéréotypés Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 19 et 20 juin. "
   },
   {
     "nom": "Apprendre à coder avec Scratch",
@@ -3889,6 +3906,18 @@
     "text": "Jeunesse !. Dans le cadre du Festival Mois Molière 2026 Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Mardi 23 juin, 18h00, 20h00.  Mots-clés : ['spectacle', 'art dramatique']."
   },
   {
+    "nom": "Anthony Kavanagh dans Nouveau spectacle en rodage",
+    "description": "Un retour très attendu d’un artiste culte, maître du rire et de l’autodérision.",
+    "période": "23 et 24 juin",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-23T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-24T22:00:00.000+02:00",
+    "text": "Anthony Kavanagh dans Nouveau spectacle en rodage. Un retour très attendu d’un artiste culte, maître du rire et de l’autodérision. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 23 et 24 juin. "
+  },
+  {
     "nom": "Musiques à Versailles - Les jeunes solistes de Versailles",
     "description": "Vivaldi, Hummel, Mozart… Concertos baroques et classiques pour violon, hautbois, cor, trompette…  Ensemble des cordes et vents solistes du CRR. Saskia Lethiec, violon et direction pédagogique.",
     "période": "Mardi 23 juin, 20h30",
@@ -3928,6 +3957,18 @@
     "text": "Amours. Dans le cadre du Festival Mois Molière 2026 Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Mercredi 24 juin, 15h00, 20h00.  Mots-clés : ['théâtre', 'comédiens']."
   },
   {
+    "nom": "Bernard Azimuth dans Bien des choses à Jacqueline",
+    "description": "Un enchevêtrement d'histoires en vrac \"façon labyrinthe\".",
+    "période": "Vendredi 26 juin, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-26T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-26T22:00:00.000+02:00",
+    "text": "Bernard Azimuth dans Bien des choses à Jacqueline. Un enchevêtrement d'histoires en vrac \"façon labyrinthe\". Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Vendredi 26 juin, 20h30. "
+  },
+  {
     "nom": "Journée des Musiques Anciennes",
     "description": "Découverte des classes et concerts",
     "période": "Samedi 27 juin, 10h00",
@@ -3942,6 +3983,18 @@
     "firstTiming.begin": "2026-06-27T10:00:00.000+02:00",
     "lastTiming.end": "2026-06-27T19:00:00.000+02:00",
     "text": "Journée des Musiques Anciennes. Découverte des classes et concerts Ça se déroule à Hôtel de la Chancellerie, 24 rue de la chancellerie, versailles, Versailles. Période : Samedi 27 juin, 10h00.  Mots-clés : ['concert', 'musique', 'baroque']."
+  },
+  {
+    "nom": "He's back - Sébastian Marx",
+    "description": "One man show, stand up en rodage.",
+    "période": "Samedi 27 juin, 20h30",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-06-27T20:30:00.000+02:00",
+    "lastTiming.end": "2026-06-27T22:00:00.000+02:00",
+    "text": "He's back - Sébastian Marx. One man show, stand up en rodage. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : Samedi 27 juin, 20h30. "
   },
   {
     "nom": "Chœur de clarinettes",
@@ -4128,6 +4181,337 @@
     "firstTiming.begin": "2027-01-29T20:30:00.000+01:00",
     "lastTiming.end": "2027-01-29T22:30:00.000+01:00",
     "text": "Ton piano danse toujours (hommage à Michel Berger). Jean Marc Sauvagnargues nous fait découvrir ou redécouvrir l’œuvre de son idole absolue Michel Berger, monument de la chanson qui nous a quitté il y a déjà presque 30ans. Après avoir réalisé un al ... Ça se déroule à Versailles Palais des Congrès, 10 rue de la chancellerie 78000 versailles, Versailles. Période : Vendredi 29 janvier 2027, 20h30.  Mots-clés : ['Concert']."
+  },
+  {
+    "nom": "Main dans la main",
+    "description": "Restitution du stage de percussions",
+    "période": "Mercredi 25 février, 18h30",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-25T18:30:00.000+01:00",
+    "lastTiming.end": "2026-02-25T19:30:00.000+01:00",
+    "text": "Main dans la main. Restitution du stage de percussions Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : Mercredi 25 février, 18h30. "
+  },
+  {
+    "nom": "Après-midi jeux vidéo",
+    "description": "Des consoles de jeux de dernière génération à ta disposition et des médiateurs pour te faire découvrir des nouveautés.  Dès 7 ans.",
+    "période": "Mercredi 25 février, 14h00, 15h00, 16h00",
+    "lieu": "Bibliothèque Choiseul",
+    "adresse": "5, rue de l'Indépendance américaine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-25T14:00:00.000+01:00",
+    "lastTiming.end": "2026-02-25T17:00:00.000+01:00",
+    "text": "Après-midi jeux vidéo. Des consoles de jeux de dernière génération à ta disposition et des médiateurs pour te faire découvrir des nouveautés.  Dès 7 ans. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : Mercredi 25 février, 14h00, 15h00, 16h00. "
+  },
+  {
+    "nom": "Visite-enquête en famille au musée",
+    "description": "L’hôtel particulier Perrin a été cambriolé !",
+    "période": "Mercredi 25 février, 15h00",
+    "lieu": "Musée Lambinet",
+    "adresse": "54, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-25T15:00:00.000+01:00",
+    "lastTiming.end": "2026-02-25T16:15:00.000+01:00",
+    "text": "Visite-enquête en famille au musée. L’hôtel particulier Perrin a été cambriolé ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Mercredi 25 février, 15h00. "
+  },
+  {
+    "nom": "Soirée films de genre Le Silence des Agneaux",
+    "description": "Animations, surprises et jeux autour du film.",
+    "période": "Mardi 24 février, 20h30",
+    "lieu": "UGC Roxane",
+    "adresse": "6, rue Saint-Simon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-24T20:30:00.000+01:00",
+    "lastTiming.end": "2026-02-24T23:00:00.000+01:00",
+    "text": "Soirée films de genre Le Silence des Agneaux. Animations, surprises et jeux autour du film. Ça se déroule à UGC Roxane, 6, rue Saint-Simon - 78000 Versailles, Versailles. Période : Mardi 24 février, 20h30. "
+  },
+  {
+    "nom": "Robot toute !",
+    "description": "Un atelier ludique mêlant construction avec ces legos, et codage. De 7 à 10 ans.",
+    "période": "Mardi 24 février, 10h00",
+    "lieu": "Bibliothèque des Prés-aux-bois",
+    "adresse": "29, rue de l'École des Postes - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-24T10:00:00.000+01:00",
+    "lastTiming.end": "2026-02-24T11:30:00.000+01:00",
+    "text": "Robot toute !. Un atelier ludique mêlant construction avec ces legos, et codage. De 7 à 10 ans. Ça se déroule à Bibliothèque des Prés-aux-bois, 29, rue de l'École des Postes - 78000 Versailles, Versailles. Période : Mardi 24 février, 10h00. "
+  },
+  {
+    "nom": "Eclats de jeunesse",
+    "description": "Ensemble Ouranos/Tanguy de Williencourt - Mozart : Ouverture La Flûte Enchantée Ravel : Pavane pour une infante défunte Mozart : Quintette pour piano et vents Moussorgski : Tableaux d’une exposition",
+    "période": "Dimanche 22 février, 17h00",
+    "lieu": "Théâtre Montansier",
+    "adresse": "13, rue des Réservoirs - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-22T17:00:00.000+01:00",
+    "lastTiming.end": "2026-02-22T18:10:00.000+01:00",
+    "text": "Eclats de jeunesse. Ensemble Ouranos/Tanguy de Williencourt - Mozart : Ouverture La Flûte Enchantée Ravel : Pavane pour une infante défunte Mozart : Quintette pour piano et vents Moussorgski : Tableaux d’une exposition Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : Dimanche 22 février, 17h00. "
+  },
+  {
+    "nom": "L'art sous toutes ses formes",
+    "description": "Des artistes réputés à inconnus vont tenter de vous faire rêver dans des mondes différents. Venez voyager avec eux et partager vos ressentis.",
+    "période": "16 - 22 février",
+    "lieu": "Carré à la Farine",
+    "adresse": "70bis rue de la paroisse 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-16T11:00:00.000+01:00",
+    "lastTiming.end": "2026-02-22T18:00:00.000+01:00",
+    "text": "L'art sous toutes ses formes. Des artistes réputés à inconnus vont tenter de vous faire rêver dans des mondes différents. Venez voyager avec eux et partager vos ressentis. Ça se déroule à Carré à la Farine, 70bis rue de la paroisse 78000 Versailles, Versailles. Période : 16 - 22 février. "
+  },
+  {
+    "nom": "Guignol - \"L'auberge des voleurs\"",
+    "description": "Retrouvez les aventures de Guignol les dimanches de février. Dès 3 ans.",
+    "période": "1 - 22 février, les dimanches",
+    "lieu": "Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes",
+    "adresse": "17, rue Anatole France - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-01T16:00:00.000+01:00",
+    "lastTiming.end": "2026-02-22T17:00:00.000+01:00",
+    "text": "Guignol - \"L'auberge des voleurs\". Retrouvez les aventures de Guignol les dimanches de février. Dès 3 ans. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 1 - 22 février, les dimanches. "
+  },
+  {
+    "nom": "ZAHO",
+    "description": "Après un concert complet en quelques heures à La Cigale de Paris en décembre 2024, et une date à la Salle Pleyel en décembre 2025 complète plus d'un an avant, Zaho revient sur le devant de la scèn ...",
+    "période": "Samedi 21 février, 20h30",
+    "lieu": "Versailles Palais des Congrès",
+    "adresse": "10 rue de la chancellerie 78000 versailles",
+    "ville": "Versailles",
+    "mots-clés": [
+      "Concert"
+    ],
+    "firstTiming.begin": "2026-02-21T20:30:00.000+01:00",
+    "lastTiming.end": "2026-02-21T22:30:00.000+01:00",
+    "text": "ZAHO. Après un concert complet en quelques heures à La Cigale de Paris en décembre 2024, et une date à la Salle Pleyel en décembre 2025 complète plus d'un an avant, Zaho revient sur le devant de la scèn ... Ça se déroule à Versailles Palais des Congrès, 10 rue de la chancellerie 78000 versailles, Versailles. Période : Samedi 21 février, 20h30.  Mots-clés : ['Concert']."
+  },
+  {
+    "nom": "Hyperactif - Hugues Lavigne",
+    "description": "Humoriste toulousain et véritable phénomène sur les réseaux sociaux, Hugues vous propose un véritable show mêlant stand-up et visuel ! Attention : Spectacle 100% hyperactif, vous êtes prévenus !",
+    "période": "20 et 21 février",
+    "lieu": "Royale Factory",
+    "adresse": "2, rue Jean Houdon - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-20T20:30:00.000+01:00",
+    "lastTiming.end": "2026-02-21T22:00:00.000+01:00",
+    "text": "Hyperactif - Hugues Lavigne. Humoriste toulousain et véritable phénomène sur les réseaux sociaux, Hugues vous propose un véritable show mêlant stand-up et visuel ! Attention : Spectacle 100% hyperactif, vous êtes prévenus ! Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 20 et 21 février. "
+  },
+  {
+    "nom": "Spectacle d'improvisation théâtrale",
+    "description": "Le Be'Ding BeDingue Théâtre propose un spectacle où les comédiens alternent des saynètes d'improvisation à partir de thèmes proposés par le public, au fil de catégories définies par le maître de jeu.",
+    "période": "Samedi 21 février, 20h30",
+    "lieu": "Le Bateau",
+    "adresse": "1, rue Georges Bizet - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-21T20:30:00.000+01:00",
+    "lastTiming.end": "2026-02-21T22:00:00.000+01:00",
+    "text": "Spectacle d'improvisation théâtrale. Le Be'Ding BeDingue Théâtre propose un spectacle où les comédiens alternent des saynètes d'improvisation à partir de thèmes proposés par le public, au fil de catégories définies par le maître de jeu. Ça se déroule à Le Bateau, 1, rue Georges Bizet - 78000 Versailles, Versailles. Période : Samedi 21 février, 20h30. "
+  },
+  {
+    "nom": "4211 km",
+    "description": "4211 km c’est la distance entre Paris et Téhéran, cette même distance parcourue par Mina et Fereydoun venus se réfugier en France après une révolution qu’on leur a volée.",
+    "période": "19 - 21 février",
+    "lieu": "Théâtre Montansier",
+    "adresse": "13, rue des Réservoirs - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T20:30:00.000+01:00",
+    "lastTiming.end": "2026-02-21T22:00:00.000+01:00",
+    "text": "4211 km. 4211 km c’est la distance entre Paris et Téhéran, cette même distance parcourue par Mina et Fereydoun venus se réfugier en France après une révolution qu’on leur a volée. Ça se déroule à Théâtre Montansier, 13, rue des Réservoirs - 78000 Versailles, Versailles. Période : 19 - 21 février. "
+  },
+  {
+    "nom": "Salon de musique - spécial concours",
+    "description": "Rendez-vous incontournables du vendredi soir à l'Hôtel de la Chancellerie",
+    "période": "30 janvier - 20 février, certains vendredis",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": [
+      "concert",
+      "musique",
+      "élèves",
+      "répertoire"
+    ],
+    "firstTiming.begin": "2026-01-30T20:00:00.000+01:00",
+    "lastTiming.end": "2026-02-20T21:30:00.000+01:00",
+    "text": "Salon de musique - spécial concours. Rendez-vous incontournables du vendredi soir à l'Hôtel de la Chancellerie Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - salle Rameau, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 30 janvier - 20 février, certains vendredis.  Mots-clés : ['concert', 'musique', 'élèves', 'répertoire']."
+  },
+  {
+    "nom": "Eurêkartes - Mini-conférence & jeux de société",
+    "description": "Rendez-vous pour une soirée alliant rencontre avec un ou une scientifique et jeux de société.",
+    "période": "Vendredi 20 février, 19h00",
+    "lieu": "Café culturel Cool Beans",
+    "adresse": "11, rue Philippe de Dangeau - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-20T19:00:00.000+01:00",
+    "lastTiming.end": "2026-02-20T20:00:00.000+01:00",
+    "text": "Eurêkartes - Mini-conférence & jeux de société. Rendez-vous pour une soirée alliant rencontre avec un ou une scientifique et jeux de société. Ça se déroule à Café culturel Cool Beans, 11, rue Philippe de Dangeau - 78000 Versailles, Versailles. Période : Vendredi 20 février, 19h00. "
+  },
+  {
+    "nom": "Semaine des orchestres 2026",
+    "description": "Orchestres et ensembles de tous les sites du Conservatoire",
+    "période": "17 - 20 février",
+    "lieu": "Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy",
+    "adresse": "24, rue de la Chancellerie - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-17T18:30:00.000+01:00",
+    "lastTiming.end": "2026-02-20T19:30:00.000+01:00",
+    "text": "Semaine des orchestres 2026. Orchestres et ensembles de tous les sites du Conservatoire Ça se déroule à Conservatoire à rayonnement régional de Versailles Grand Parc - Auditorium Claude Debussy, 24, rue de la Chancellerie - 78000 Versailles, Versailles. Période : 17 - 20 février. "
+  },
+  {
+    "nom": "Les jardins d'Orient",
+    "description": "Jardins chinois et idéal lettré",
+    "période": "Vendredi 20 février, 14h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-20T14:30:00.000+01:00",
+    "lastTiming.end": "2026-02-20T16:00:00.000+01:00",
+    "text": "Les jardins d'Orient. Jardins chinois et idéal lettré Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Vendredi 20 février, 14h30. "
+  },
+  {
+    "nom": "Conférence en ligne - Philosophie - Questions d'éthique",
+    "description": "L'hospitalité.",
+    "période": "Jeudi 19 février, 18h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T18:30:00.000+01:00",
+    "lastTiming.end": "2026-02-19T19:30:00.000+01:00",
+    "text": "Conférence en ligne - Philosophie - Questions d'éthique. L'hospitalité. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 18h30. "
+  },
+  {
+    "nom": "Jeudi musical : Splendeurs de Dresde",
+    "description": "Le Centre de musique baroque de Versailles vous invite à la nouvelle saison des Jeudis musicaux, auditions hebdomadaires du Chœur des Pages et des Chantres du CMBV à la Chapelle royale de Versailles.",
+    "période": "Jeudi 19 février, 17h30",
+    "lieu": "Chapelle royale",
+    "adresse": "Château de Versailles - Place d'Armes - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T17:30:00.000+01:00",
+    "lastTiming.end": "2026-02-19T18:30:00.000+01:00",
+    "text": "Jeudi musical : Splendeurs de Dresde. Le Centre de musique baroque de Versailles vous invite à la nouvelle saison des Jeudis musicaux, auditions hebdomadaires du Chœur des Pages et des Chantres du CMBV à la Chapelle royale de Versailles. Ça se déroule à Chapelle royale, Château de Versailles - Place d'Armes - 78000 Versailles, Versailles. Période : Jeudi 19 février, 17h30. "
+  },
+  {
+    "nom": "Histoire du bijou",
+    "description": "La Renaissance (partie 1) : les bijoux, le reflet d'un nouveau monde.",
+    "période": "Jeudi 19 février, 16h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T16:30:00.000+01:00",
+    "lastTiming.end": "2026-02-19T18:00:00.000+01:00",
+    "text": "Histoire du bijou. La Renaissance (partie 1) : les bijoux, le reflet d'un nouveau monde. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 16h30. "
+  },
+  {
+    "nom": "Paroles de chercheurs",
+    "description": "Robotique sociétale et émotionnelle.",
+    "période": "Jeudi 19 février, 14h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T14:30:00.000+01:00",
+    "lastTiming.end": "2026-02-19T16:00:00.000+01:00",
+    "text": "Paroles de chercheurs. Robotique sociétale et émotionnelle. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 14h30. "
+  },
+  {
+    "nom": "Les midis en musique de l'UOV - \"Solos\"",
+    "description": "Rendez-vous musical présenté en partenariat avec le Conservatoire à rayonnement régional de Versailles Grand Parc.",
+    "période": "Jeudi 19 février, 12h00",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T12:00:00.000+01:00",
+    "lastTiming.end": "2026-02-19T13:00:00.000+01:00",
+    "text": "Les midis en musique de l'UOV - \"Solos\". Rendez-vous musical présenté en partenariat avec le Conservatoire à rayonnement régional de Versailles Grand Parc. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Jeudi 19 février, 12h00. "
+  },
+  {
+    "nom": "Sophro'bib Séniors",
+    "description": "Séance de découverte de la sophrologie animée par Chloé Dufour, sophrologue : présentation d'exercices faciles à mettre en place au quotidien (respiration, relaxation...)",
+    "période": "Jeudi 19 février, 10h00",
+    "lieu": "Bibliothèque des Prés-aux-bois",
+    "adresse": "29, rue de l'École des Postes - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-19T10:00:00.000+01:00",
+    "lastTiming.end": "2026-02-19T10:45:00.000+01:00",
+    "text": "Sophro'bib Séniors. Séance de découverte de la sophrologie animée par Chloé Dufour, sophrologue : présentation d'exercices faciles à mettre en place au quotidien (respiration, relaxation...) Ça se déroule à Bibliothèque des Prés-aux-bois, 29, rue de l'École des Postes - 78000 Versailles, Versailles. Période : Jeudi 19 février, 10h00. "
+  },
+  {
+    "nom": "Poésie Ouverte : Fabienne Raphoz",
+    "description": "Venez à la rencontre de l'auteure Fabienne Raphoz et découvrez son œuvre.",
+    "période": "Mercredi 18 février, 18h00",
+    "lieu": "Salle Augusta Holmès (Bibliothèque Choiseul)",
+    "adresse": "5, rue de l'Indépendance Américaine- 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-18T18:00:00.000+01:00",
+    "lastTiming.end": "2026-02-18T19:30:00.000+01:00",
+    "text": "Poésie Ouverte : Fabienne Raphoz. Venez à la rencontre de l'auteure Fabienne Raphoz et découvrez son œuvre. Ça se déroule à Salle Augusta Holmès (Bibliothèque Choiseul), 5, rue de l'Indépendance Américaine- 78000 Versailles, Versailles. Période : Mercredi 18 février, 18h00. "
+  },
+  {
+    "nom": "Conférence en ligne - Histoire du théâtre",
+    "description": "Le théâtre romantique.",
+    "période": "Mercredi 18 février, 18h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-18T18:30:00.000+01:00",
+    "lastTiming.end": "2026-02-18T19:30:00.000+01:00",
+    "text": "Conférence en ligne - Histoire du théâtre. Le théâtre romantique. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 février, 18h30. "
+  },
+  {
+    "nom": "Verdi et Wagner sur le ring : deux titans face-à-face",
+    "description": "Le vieillard prodigieux : Otello (1887) et Falstaff (1893).",
+    "période": "Mercredi 18 février, 14h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-18T14:30:00.000+01:00",
+    "lastTiming.end": "2026-02-18T18:00:00.000+01:00",
+    "text": "Verdi et Wagner sur le ring : deux titans face-à-face. Le vieillard prodigieux : Otello (1887) et Falstaff (1893). Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 février, 14h30. "
+  },
+  {
+    "nom": "Montagnes sacrées et pyramides autour du monde",
+    "description": "Les pyramides d'Egypte.",
+    "période": "Mercredi 18 février, 16h30",
+    "lieu": "Université Ouverte de Versailles",
+    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-18T16:30:00.000+01:00",
+    "lastTiming.end": "2026-02-18T18:00:00.000+01:00",
+    "text": "Montagnes sacrées et pyramides autour du monde. Les pyramides d'Egypte. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : Mercredi 18 février, 16h30. "
+  },
+  {
+    "nom": "Atelier-goûter de Carnaval au musée",
+    "description": "Les peintures et sculptures du musée fêtent aussi Carnaval !",
+    "période": "Mercredi 18 février, 15h30",
+    "lieu": "Musée Lambinet",
+    "adresse": "54, boulevard de la Reine - 78000 Versailles",
+    "ville": "Versailles",
+    "mots-clés": null,
+    "firstTiming.begin": "2026-02-18T15:30:00.000+01:00",
+    "lastTiming.end": "2026-02-18T17:00:00.000+01:00",
+    "text": "Atelier-goûter de Carnaval au musée. Les peintures et sculptures du musée fêtent aussi Carnaval ! Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Mercredi 18 février, 15h30. "
   },
   {
     "nom": "Bébé baroque : atelier musical pour les tout-petits",
@@ -9985,18 +10369,6 @@
     "firstTiming.begin": "2025-10-29T16:00:00.000+01:00",
     "lastTiming.end": "2025-10-29T17:15:00.000+01:00",
     "text": "COMPLET Visite-créative Paysages au fil de l'eau. Embarquez avec les peintres postimpressionnistes. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Mercredi 29 octobre 2025, 16h00. "
-  },
-  {
-    "nom": "Rencontre artistique",
-    "description": "Un moment d'échange pour découvrir le travail de l'artiste plasticienne Caroline Bouquet et les documents anciens qui l'ont inspirée.",
-    "période": "Mercredi 29 octobre 2025, 15h00",
-    "lieu": "Bibliothèque Choiseul",
-    "adresse": "5, rue de l'Indépendance américaine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-10-29T15:00:00.000+01:00",
-    "lastTiming.end": "2025-10-29T17:00:00.000+01:00",
-    "text": "Rencontre artistique. Un moment d'échange pour découvrir le travail de l'artiste plasticienne Caroline Bouquet et les documents anciens qui l'ont inspirée. Ça se déroule à Bibliothèque Choiseul, 5, rue de l'Indépendance américaine - 78000 Versailles, Versailles. Période : Mercredi 29 octobre 2025, 15h00. "
   },
   {
     "nom": "Projection du film \"Nuages flottants\"",
@@ -16784,113 +17156,5 @@
     "firstTiming.begin": "2025-02-26T15:00:00.000+01:00",
     "lastTiming.end": "2025-02-26T16:00:00.000+01:00",
     "text": "Visite contée du musée. Nouveau parcours conté. Dès 2 ans. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Mercredi 26 février 2025, 15h00. "
-  },
-  {
-    "nom": "Nuances plurielles",
-    "description": "Nuances plurielles, notre collectif de 7 artistes, expose des peintures, gravures et sculptures abstraites et figuratives autour de la nature et de la couleur.",
-    "période": "18 - 23 février 2025",
-    "lieu": "Carré à la Farine",
-    "adresse": "70 bis, rue de la Paroisse - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-18T11:00:00.000+01:00",
-    "lastTiming.end": "2025-02-23T18:00:00.000+01:00",
-    "text": "Nuances plurielles. Nuances plurielles, notre collectif de 7 artistes, expose des peintures, gravures et sculptures abstraites et figuratives autour de la nature et de la couleur. Ça se déroule à Carré à la Farine, 70 bis, rue de la Paroisse - 78000 Versailles, Versailles. Période : 18 - 23 février 2025. "
-  },
-  {
-    "nom": "Guignol - \"L'auberge des voleurs\"",
-    "description": "Retrouvez les aventures de Guignol. Dès 3 ans.",
-    "période": "2 - 23 février 2025, les dimanches",
-    "lieu": "Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes",
-    "adresse": "17, rue Anatole France - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-02T16:00:00.000+01:00",
-    "lastTiming.end": "2025-02-23T17:00:00.000+01:00",
-    "text": "Guignol - \"L'auberge des voleurs\". Retrouvez les aventures de Guignol. Dès 3 ans. Ça se déroule à Académie Internationale des Arts du Spectacle (AIDAS) - Domaine des Grands Chênes, 17, rue Anatole France - 78000 Versailles, Versailles. Période : 2 - 23 février 2025, les dimanches. "
-  },
-  {
-    "nom": "Quentin Vana, Tout va bien...",
-    "description": "Spectacle International et tout public de mime et d’humour visuel moderne comme on en fait peu.",
-    "période": "21 et 22 février 2025",
-    "lieu": "Royale Factory",
-    "adresse": "2, rue Jean Houdon - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-21T21:00:00.000+01:00",
-    "lastTiming.end": "2025-02-22T22:00:00.000+01:00",
-    "text": "Quentin Vana, Tout va bien.... Spectacle International et tout public de mime et d’humour visuel moderne comme on en fait peu. Ça se déroule à Royale Factory, 2, rue Jean Houdon - 78000 Versailles, Versailles. Période : 21 et 22 février 2025. "
-  },
-  {
-    "nom": "Stages jeune public / Théâtre et improvisation",
-    "description": "Animé par Miriam Moléon, comédienne, pédagogue spécialisée.",
-    "période": "17 - 21 février 2025",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-17T14:00:00.000+01:00",
-    "lastTiming.end": "2025-02-21T17:00:00.000+01:00",
-    "text": "Stages jeune public / Théâtre et improvisation. Animé par Miriam Moléon, comédienne, pédagogue spécialisée. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 17 - 21 février 2025. "
-  },
-  {
-    "nom": "Stages adultes - Initiation au dessin et à l'aquarelle",
-    "description": "Une initiation pour acquérir la technique du dessin et de l'aquarelle en passant par l’observation et l’étude sur le motif.",
-    "période": "17 - 21 février 2025",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-17T13:30:00.000+01:00",
-    "lastTiming.end": "2025-02-21T16:30:00.000+01:00",
-    "text": "Stages adultes - Initiation au dessin et à l'aquarelle. Une initiation pour acquérir la technique du dessin et de l'aquarelle en passant par l’observation et l’étude sur le motif. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 17 - 21 février 2025. "
-  },
-  {
-    "nom": "Stages jeune public : \"créer un clip vidéo avec son smartphone\"",
-    "description": "Adolescents (de 12 à 16 ans).",
-    "période": "17 - 21 février 2025",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-17T13:30:00.000+01:00",
-    "lastTiming.end": "2025-02-21T16:30:00.000+01:00",
-    "text": "Stages jeune public : \"créer un clip vidéo avec son smartphone\". Adolescents (de 12 à 16 ans). Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 17 - 21 février 2025. "
-  },
-  {
-    "nom": "Visite-enquête en famille au musée",
-    "description": "L’hôtel particulier Perrin a été cambriolé ! Dès 7 ans.",
-    "période": "Vendredi 21 février 2025, 15h00",
-    "lieu": "Musée Lambinet",
-    "adresse": "54, boulevard de la Reine - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-21T15:00:00.000+01:00",
-    "lastTiming.end": "2025-02-21T16:15:00.000+01:00",
-    "text": "Visite-enquête en famille au musée. L’hôtel particulier Perrin a été cambriolé ! Dès 7 ans. Ça se déroule à Musée Lambinet, 54, boulevard de la Reine - 78000 Versailles, Versailles. Période : Vendredi 21 février 2025, 15h00. "
-  },
-  {
-    "nom": "Stages jeune public / dessin (initiation)",
-    "description": "Les enfants de 7 à 12 ans apprendront à regarder et à dessiner ce qu’ils voient en se basant sur l’observation et l’analyse parlée pour la relier à l’objet. De 7 à 12 ans.",
-    "période": "17 - 21 février 2025",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-17T10:00:00.000+01:00",
-    "lastTiming.end": "2025-02-21T12:30:00.000+01:00",
-    "text": "Stages jeune public / dessin (initiation). Les enfants de 7 à 12 ans apprendront à regarder et à dessiner ce qu’ils voient en se basant sur l’observation et l’analyse parlée pour la relier à l’objet. De 7 à 12 ans. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 17 - 21 février 2025. "
-  },
-  {
-    "nom": "Stages jeune public / Russe (initiation) - \" Michka-club \"",
-    "description": "Animé par Svetlana Trouvé, professeur de russe.",
-    "période": "17 - 21 février 2025",
-    "lieu": "Université Ouverte de Versailles",
-    "adresse": "6, impasse des Gendarmes - entrée B - 78000 Versailles",
-    "ville": "Versailles",
-    "mots-clés": null,
-    "firstTiming.begin": "2025-02-17T10:30:00.000+01:00",
-    "lastTiming.end": "2025-02-21T12:30:00.000+01:00",
-    "text": "Stages jeune public / Russe (initiation) - \" Michka-club \". Animé par Svetlana Trouvé, professeur de russe. Ça se déroule à Université Ouverte de Versailles, 6, impasse des Gendarmes - entrée B - 78000 Versailles, Versailles. Période : 17 - 21 février 2025. "
   }
 ]

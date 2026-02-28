@@ -36,9 +36,11 @@ Question utilisateur
 |---|---|
 | Source de données | API Open Agenda |
 | Embeddings | Mistral (mistral-embed, 1 024 dimensions) |
+| Chunking | LangChain (RecursiveCharacterTextSplitter, 500 car.) |
 | Base vectorielle | Faiss (IndexFlatL2) |
 | LLM génératif | Mistral (mistral-small-latest) |
 | Orchestration | LangChain |
+| Tests | pytest |
 | Langage | Python 3.13 |
 
 ## Installation
@@ -65,7 +67,11 @@ pip install -r requirements.txt
 
 ### 4. Configurer les clés API
 
-Créer un fichier `.env` à la racine du projet :
+Copier le fichier `example.env` en `.env` et renseigner vos clés :
+
+```bash
+cp example.env .env
+```
 
 ```
 MISTRAL_API_KEY=votre_clé_mistral
@@ -86,11 +92,11 @@ python collect_events.py
 # 3. Nettoyer et préparer les données
 python clean_events.py
 
-# 4. Créer les embeddings et l'index Faiss
+# 4. Créer les chunks, embeddings et l'index Faiss
 python build_index.py
 
 # 5. Lancer les tests
-python tests.py
+python -m pytest -v
 
 # 6. Lancer le chatbot
 python rag_chain.py
@@ -102,21 +108,42 @@ python rag_chain.py
 python rag_chain.py
 ```
 
+## Structure du projet
+
+```
+Projet_11/
+├── explore_api.py              # Exploration des agendas Open Agenda
+├── collect_events.py           # Collecte des événements (pagination par curseur)
+├── clean_events.py             # Nettoyage, filtrage et construction du champ text
+├── build_index.py              # Chunking, embeddings Mistral et index Faiss
+├── rag_chain.py                # Chatbot RAG complet (Faiss + Mistral)
+├── test_search.py              # Test de la recherche Faiss (validation intermédiaire)
+├── tests/
+│   ├── test_preprocessing.py   # Tests qualité des données (pytest)
+│   └── test_faiss_index.py     # Tests index Faiss et recherche (pytest)
+├── evenements_versailles.json  # Données brutes API
+├── evenements_nettoyes.json    # Données nettoyées (1 369 événements)
+├── faiss_index/                # Index vectoriel Faiss
+├── requirements.txt            # Dépendances Python
+├── example.env                 # Template des variables d'environnement
+├── .env                        # Clés API (non versionné)
+└── .gitignore                  # Fichiers exclus de Git
+├── Rapport_Technique_PulsEvents.docx   # Rapport technique
+├── Jeu_Test_QR.pdf                     # Jeu de données test annoté
+```
+
 ## Description des fichiers
 
 | Fichier | Rôle |
 |---|---|
 | `explore_api.py` | Exploration des agendas Open Agenda, classement par volume d'événements sur 1 an |
-| `collect_events.py` | Pagination et collecte des événements de l'agenda Versailles (uid 60871835) |
+| `collect_events.py` | Pagination par curseur et collecte des événements de l'agenda Versailles (uid 60871835) |
 | `clean_events.py` | Nettoyage : filtrage (titre, description, fraîcheur < 1 an), extraction des champs, construction du champ `text` pour vectorisation |
-| `build_index.py` | Génération des embeddings Mistral et création de l'index Faiss |
-| `test_search.py` | Test de la recherche de similarité Faiss |
-| `rag_chain.py` | Chatbot RAG complet : recherche Faiss + génération Mistral |
-| `tests.py` | Tests unitaires (9 tests : qualité des données, région, fraîcheur, index Faiss) |
-| `evenements_versailles.json` | Données brutes de l'API Open Agenda |
-| `evenements_nettoyes.json` | Données nettoyées et prêtes pour vectorisation (1 369 événements) |
-| `faiss_index/` | Index Faiss sauvegardé (vecteurs des 1 369 événements) |
-| `requirements.txt` | Dépendances Python |
+| `build_index.py` | Chunking des textes (RecursiveCharacterTextSplitter, 500 car. + overlap 50), génération des embeddings Mistral et création de l'index Faiss |
+| `rag_chain.py` | Chatbot RAG complet : recherche Faiss (top 5) + génération Mistral |
+| `test_search.py` | Test intermédiaire de la recherche de similarité Faiss |
+| `tests/test_preprocessing.py` | 5 tests pytest : présence titre, description, champ text, région, fraîcheur |
+| `tests/test_faiss_index.py` | 3 tests pytest : existence dossier, fichier index, recherche vectorielle |
 
 ## Données
 
@@ -129,14 +156,20 @@ python rag_chain.py
 ## Tests
 
 ```bash
-python tests.py
+python -m pytest -v
 ```
 
-9 tests couvrant :
+8 tests couvrant :
 - Présence des champs obligatoires (titre, description, text)
-- Région correcte (≥ 95% à Versailles)
+- Cohérence géographique (≥ 95% à Versailles)
 - Fraîcheur des données (< 1 an)
 - Existence de l'index Faiss
 - Fonctionnement de la recherche de similarité
 
+## Résultats
 
+Le système a été évalué sur 12 questions couvrant différents types de requêtes (thème, lieu, public, critère croisé, hors périmètre). 10 requêtes retournent des événements pertinents, 1 refus correct (hors périmètre), 0 hallucination. Voir le jeu de données test annoté pour le détail.
+
+**Points forts** : recherche sémantique efficace, réponses structurées avec dates et lieux, bonne couverture thématique.
+
+**Limitations identifiées** : pas de filtrage temporel (le RAG ne sait pas quel jour on est), dépendance aux descriptions pour les critères implicites (gratuit/payant).
